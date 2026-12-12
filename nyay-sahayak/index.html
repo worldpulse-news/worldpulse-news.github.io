@@ -162,6 +162,7 @@ td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
 </style>
 <footer class="foot"><div class="wrap">
   <p data-i18n="ft1"><b>Not legal advice.</b> Nyay Sahayak is a general information guide for beginners, not a lawyer. Laws, section numbers and limits change through amendments and court rulings. Always check the bare text on <a href="https://www.indiacode.nic.in">indiacode.nic.in</a> and talk to an advocate or your District Legal Services Authority (free for women, children, SC/ST persons, people in custody and those under the income limit) before acting.</p>
+  <p data-i18n="ft3">We count anonymous usage (which guides are opened, language, state chosen, rough country/state from the network) to improve this guide. No cookies, no names, no search text and no IP addresses are stored.</p>
   <p data-i18n="ft2">Information current to the best of our knowledge as of December 2026. If a helpline or portal does not work, dial 112.</p>
 </div></footer>
 
@@ -354,6 +355,21 @@ const G=[["FIR","First Information Report: the first written record of a cogniza
 
 const H=[["112","Emergency Response Support System: police, fire, ambulance (all India)"],["100","Police"],["181","Women Helpline (24×7)"],["1091","Women's police helpline (many states)"],["1098","Child Helpline"],["1930","Cyber financial fraud; also cybercrime.gov.in"],["14567","Elder Line for senior citizens"],["15100","NALSA free legal aid"],["1915","National Consumer Helpline"],["14566","National helpline against atrocities on SC/ST"],["14416","Tele-MANAS mental health support"],["108 / 102","Ambulance"]];
 
+/* usage tracker: GoatCounter (no cookies, no IP stored). Live only on the public GitHub Pages site. */
+const GC="nyaysahayak";
+const TQ=[];
+function track(path,title){
+  const ev={path:path,title:title||path,event:true};
+  if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count(ev)}catch(e){}}else TQ.push(ev);
+}
+if(GC&&/github\.io$/.test(location.hostname)){
+  window.goatcounter={no_onload:false};
+  const sc=document.createElement("script");sc.async=true;sc.src="https://gc.zgo.at/count.js";
+  sc.dataset.goatcounter=`https://${GC}.goatcounter.com/count`;
+  sc.onload=()=>{setTimeout(()=>{while(TQ.length)track(TQ[0].path,TQ.shift().title)},500)};
+  document.head.appendChild(sc);
+}
+let sTimer=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const EN={cnt1:"matching situation",cntN:"matching situations",none:"No match. Try simpler words, or pick a category.",try:"Try:",ph:"Search: dowry, cheque bounce, divorce, theft, stalking…",cph:"e.g. 420, 498A, 154, 65B, bail",laws:"Laws and sections that apply",thLaw:"Law",thSec:"Section",thOld:"Old section",thWhat:"What it covers",todo:"What to do now",where:"Where to go",evid:"Evidence to keep",tl:"Time limit",call:"Call",copy:"Copy this guide",link:"Copy link",copied:"Copied",nocopy:"Copy not allowed here",disc:"General information, not legal advice. Every case turns on its facts. Talk to an advocate or the District Legal Services Authority (15100) before filing.",stPick:"Select your state in the search bar to see state laws that also apply.",stNone:"No special {s} law changes the central law for this situation. The central sections above apply.",stAlso:"Also applies in {s}",stH0:"Laws specific to your state",stH:"Laws specific to {s}",chooseH:"Choose a state",chooseP:"Use the state menu at the top to see that state's rent, land, police and special laws.",latestH:"Check the latest",latestP:"State laws are amended often. Verify on indiacode.nic.in or the state law department site.",portals:"Portals",actNote:"",allIndia:"All India"};
@@ -440,13 +456,15 @@ $("#det").addEventListener("click",e=>{
   if(!cur)return;const x=cur;
   if(e.target.id==="cp")copyText(`${f(x,"t")}\n\n${f(x,"s")}\n\n${u("laws")}:\n${x.l.map((l,i)=>`- ${l[0]} ${l[1]}${l[2]!=="—"?` (${l[2]})`:""}: ${lawD(x,i)}`).join("\n")}\n\n${u("todo")}:\n${f(x,"d").map((d,i)=>`${i+1}. ${d}`).join("\n")}\n\n${u("where")}: ${f(x,"w")}\n${u("tl")}: ${f(x,"tl")}\n${u("call")}: ${x.h.join(", ")}\n\n(${u("disc")} Nyay Sahayak)`);
   if(e.target.id==="sh")copyText(location.href.split("#")[0]+"#"+x.id);
+  if(e.target.id==="cp")track(`copy-guide/${x.id}`,`Copied guide: ${x.t} [${L}]`);
+  if(e.target.id==="sh")track(`copy-link/${x.id}`,`Copied link: ${x.t}`);
 });
-$("#list").addEventListener("click",e=>{const b=e.target.closest(".it");if(b)show(I.find(x=>x.id===b.dataset.id),true)});
-$("#chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.dataset.c;for(const c of document.querySelectorAll(".chip"))c.setAttribute("aria-pressed",c===b);cur=null;render()});
-$("#try").addEventListener("click",e=>{const t=e.target.dataset.t;if(t){$("#q").value=t;cur=null;render()}});
-$("#q").addEventListener("input",()=>{cur=null;render()});
-$("#st").addEventListener("change",e=>{state=e.target.value;try{localStorage.setItem("ns-state",state)}catch(_){};renderState();if(cur)show(cur,false)});
-$("#lang").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&b.dataset.l!==L)setLang(b.dataset.l)});
+$("#list").addEventListener("click",e=>{const b=e.target.closest(".it");if(!b)return;const x=I.find(x=>x.id===b.dataset.id);show(x,true);track(`open/${x.id}`,`Opened: ${x.t} [${L}]`)});
+$("#chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.dataset.c;for(const c of document.querySelectorAll(".chip"))c.setAttribute("aria-pressed",c===b);cur=null;render();track(`category/${cat}`,`Category: ${cat}`)});
+$("#try").addEventListener("click",e=>{const t=e.target.dataset.t;if(t){$("#q").value=t;cur=null;render();if(cur)track(`example/${cur.id}`,`Example search → ${cur.t} [${L}]`)}});
+$("#q").addEventListener("input",()=>{cur=null;render();clearTimeout(sTimer);sTimer=setTimeout(()=>{if(!$("#q").value.trim())return;if(cur)track(`search/${cur.id}`,`Search → top result: ${cur.t} [${L}]`);else track("search/no-result",`Search with no result [${L}]`)},1500)});
+$("#st").addEventListener("change",e=>{state=e.target.value;try{localStorage.setItem("ns-state",state)}catch(_){};renderState();if(cur)show(cur,false);track(`state/${state}`,`State chosen: ${state}`)});
+$("#lang").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&b.dataset.l!==L){setLang(b.dataset.l);track(`language/${b.dataset.l}`,`Language: ${b.textContent}`)}});
 
 function renderState(){
   $("#stH").textContent=state==="All India"?u("stH0"):u("stH",state);
@@ -458,10 +476,11 @@ function renderConv(){
   const r=C.filter(c=>!q||c.join(" ").toLowerCase().includes(q));
   $("#ctab tbody").innerHTML=r.map(c=>`<tr><td class="old">${esc(c[0])}</td><td class="new">${esc(c[1])}</td><td>${esc(c[2])}</td></tr>`).join("")||`<tr><td colspan="3">—</td></tr>`;
 }
-$("#cq").addEventListener("input",renderConv);
+let cTimer=null;$("#cq").addEventListener("input",()=>{renderConv();clearTimeout(cTimer);cTimer=setTimeout(()=>track("converter/used","IPC→BNS converter used"),1500)});
 
 const h0=location.hash.slice(1);const fromHash=I.find(x=>x.id===h0);
-chrome();render();if(fromHash)show(fromHash,false);
+chrome();render();if(fromHash){show(fromHash,false);track(`shared-link/${fromHash.id}`,`Arrived via shared link: ${fromHash.t}`)}
+document.querySelector(".nav").addEventListener("click",e=>{const a=e.target.closest("a");if(a)track(`nav${a.getAttribute("href").replace("#","/")}`,`Menu: ${a.getAttribute("href")}`)});
 window.addEventListener("hashchange",()=>{const x=I.find(i=>i.id===location.hash.slice(1));if(x&&x!==cur)show(x,true)});
 renderState();renderConv();
 if(L!=="en")setLang(L);
