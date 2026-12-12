@@ -35,15 +35,22 @@ button,input,select{font:inherit;font-size:16px}
 .nav{display:flex;gap:16px;flex-wrap:wrap}
 .nav a{color:#fff;opacity:.88;text-decoration:none;font-size:14px}
 .nav a:hover{opacity:1;text-decoration:underline}
-.lang{display:flex;gap:4px;background:rgba(0,0,0,.25);border-radius:99px;padding:3px}
-.lang button{background:none;border:0;color:#fff;border-radius:99px;padding:6px 12px;min-height:36px;cursor:pointer;font-size:14px}
-.lang button[aria-pressed=true]{background:#fff;color:#5c1520;font-weight:600}
+.lbar{background:#2a0b10;color:#fff}
+.lbar .wrap{display:flex;align-items:center;justify-content:center;gap:10px 16px;flex-wrap:wrap;padding-block:10px}
+.lbar span{font-size:15px;opacity:.9}
+.lang{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.lang button{background:transparent;border:1.5px solid rgba(255,255,255,.5);color:#fff;border-radius:10px;padding:8px 18px;min-height:44px;min-width:96px;cursor:pointer;font-size:17px;font-weight:600}
+.lang button:hover{border-color:#fff}
+.lang button[aria-pressed=true]{background:#e8731a;border-color:#e8731a;color:#fff}
 .sos i{font-style:normal}
 </style>
+<div class="lbar"><div class="wrap">
+  <span>Choose language · <span lang="hi">भाषा चुनें</span> · <span lang="bn">ভাষা বেছে নিন</span></span>
+  <div class="lang" id="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">English</button><button data-l="hi" aria-pressed="false" lang="hi">हिन्दी</button><button data-l="bn" aria-pressed="false" lang="bn">বাংলা</button></div>
+</div></div>
 <header class="top"><div class="wrap">
   <div class="brand"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M16 4v24M9 28h14M6 9h20"/><path d="M6 9l-4 9h8zM26 9l-4 9h8z"/></g><circle cx="16" cy="5" r="2" fill="#e8731a"/></svg><b>Nyay Sahayak</b><span style="opacity:.75;font-size:13px" data-i18n="tag">legal first-aid for India</span></div>
   <nav class="nav"><a href="#finder" data-i18n="nav1">Find my law</a><a href="#state" data-i18n="nav2">State laws</a><a href="#convert" data-i18n="nav3">IPC → BNS</a><a href="#rights" data-i18n="nav4">Know your rights</a><a href="#help" data-i18n="nav5">Helplines</a></nav>
-  <div class="lang" id="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">English</button><button data-l="hi" aria-pressed="false" lang="hi">हिन्दी</button><button data-l="bn" aria-pressed="false" lang="bn">বাংলা</button></div>
 </div></header>
 
 <style>
