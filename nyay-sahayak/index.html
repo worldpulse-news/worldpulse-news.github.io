@@ -4,15 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nyay Sahayak — Indian legal guide</title>
-<meta name="claude:search" content="A searchable legal first-aid guide for Indian law. A person types what happened, such as a theft, domestic violence, divorce, cheque bounce or online fraud, and sees the matching sections of BNS, BNSS and BSA alongside the old IPC and CrPC numbers, first steps, evidence, time limits and helplines. It also has a state-law filter, an IPC to BNS section converter and a know-your-rights glossary. Styled like a legal reference handbook in maroon and white.">
+<meta name="claude:search" content="A searchable legal first-aid guide for Indian law, in English, Hindi and Bengali. A person types what happened, such as a theft, domestic violence, divorce, cheque bounce or online fraud, and sees the matching sections of BNS, BNSS and BSA alongside the old IPC and CrPC numbers, first steps, evidence, time limits and helplines. It also has a state-law filter, an IPC to BNS section converter and a know-your-rights glossary. Styled like a legal reference handbook in maroon and white.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Serif+Devanagari:wght@600;700&family=Noto+Sans+Bengali:wght@400;600&family=Noto+Serif+Bengali:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#14100f);--ink:light-dark(#1b1717,#f2ecea);--mut:light-dark(#5d5555,#b7acaa);--line:light-dark(#e6dfdd,#3a302e);--card:light-dark(#faf6f5,#1e1817);--mar:#7a1f2b;--mar2:light-dark(#7a1f2b,#e48b97);--teal:light-dark(#1f5a66,#7cc3cf);--acc:#e8731a;--tint:light-dark(#f6e8ea,#2c1a1d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.1;margin:0}
+:lang(hi) body{font-family:Inter,"Noto Sans Devanagari",sans-serif}:lang(hi) h1,:lang(hi) h2,:lang(hi) h3{font-family:"Noto Serif Devanagari",serif;line-height:1.3}
+:lang(bn) body{font-family:Inter,"Noto Sans Bengali",sans-serif}:lang(bn) h1,:lang(bn) h2,:lang(bn) h3{font-family:"Noto Serif Bengali",serif;line-height:1.3}
 a{color:var(--teal)}
 .wrap{max-width:1240px;margin:0 auto;padding:0 18px}
 pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
@@ -33,10 +35,15 @@ button,input,select{font:inherit;font-size:16px}
 .nav{display:flex;gap:16px;flex-wrap:wrap}
 .nav a{color:#fff;opacity:.88;text-decoration:none;font-size:14px}
 .nav a:hover{opacity:1;text-decoration:underline}
+.lang{display:flex;gap:4px;background:rgba(0,0,0,.25);border-radius:99px;padding:3px}
+.lang button{background:none;border:0;color:#fff;border-radius:99px;padding:6px 12px;min-height:36px;cursor:pointer;font-size:14px}
+.lang button[aria-pressed=true]{background:#fff;color:#5c1520;font-weight:600}
+.sos i{font-style:normal}
 </style>
 <header class="top"><div class="wrap">
-  <div class="brand"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M16 4v24M9 28h14M6 9h20"/><path d="M6 9l-4 9h8zM26 9l-4 9h8z"/></g><circle cx="16" cy="5" r="2" fill="#e8731a"/></svg><b>Nyay Sahayak</b><span style="opacity:.75;font-size:13px">legal first-aid for India</span></div>
-  <nav class="nav"><a href="#finder">Find my law</a><a href="#state">State laws</a><a href="#convert">IPC → BNS</a><a href="#rights">Know your rights</a><a href="#help">Helplines</a></nav>
+  <div class="brand"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M16 4v24M9 28h14M6 9h20"/><path d="M6 9l-4 9h8zM26 9l-4 9h8z"/></g><circle cx="16" cy="5" r="2" fill="#e8731a"/></svg><b>Nyay Sahayak</b><span style="opacity:.75;font-size:13px" data-i18n="tag">legal first-aid for India</span></div>
+  <nav class="nav"><a href="#finder" data-i18n="nav1">Find my law</a><a href="#state" data-i18n="nav2">State laws</a><a href="#convert" data-i18n="nav3">IPC → BNS</a><a href="#rights" data-i18n="nav4">Know your rights</a><a href="#help" data-i18n="nav5">Helplines</a></nav>
+  <div class="lang" id="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">English</button><button data-l="hi" aria-pressed="false" lang="hi">हिन्दी</button><button data-l="bn" aria-pressed="false" lang="bn">বাংলা</button></div>
 </div></header>
 
 <style>
@@ -57,19 +64,19 @@ button,input,select{font:inherit;font-size:16px}
 .try button{background:none;border:0;color:#ffd7b0;text-decoration:underline;cursor:pointer;padding:4px;font-size:14px}
 </style>
 <section class="hero" id="finder"><div class="wrap">
-  <h1>What happened? Find the law that applies.</h1>
-  <p>Describe the incident in simple words, in English or Hinglish (e.g. <i>“pati maar peet karta hai”</i>, <i>“UPI fraud”</i>, <i>“zameen par kabza”</i>). You get the relevant sections of the new codes (BNS, BNSS, BSA) and the old IPC/CrPC numbers they replaced on 1 July 2024, what to do first, where to go and what evidence to keep.</p>
+  <h1 data-i18n="h1">What happened? Find the law that applies.</h1>
+  <p data-i18n="heroP">Describe the incident in simple words, in English or Hinglish (e.g. <i>“pati maar peet karta hai”</i>, <i>“UPI fraud”</i>, <i>“zameen par kabza”</i>). You get the relevant sections of the new codes (BNS, BNSS, BSA) and the old IPC/CrPC numbers they replaced on 1 July 2024, what to do first, where to go and what evidence to keep.</p>
   <div class="sbox">
     <input id="q" type="search" placeholder="Search: dowry, cheque bounce, divorce, theft, stalking…" aria-label="Describe your incident" autocomplete="off">
     <select id="st" aria-label="Your state or UT"></select>
   </div>
   <div class="try" id="try">Try:</div>
   <div class="chips" id="chips" role="group" aria-label="Category"></div>
-  <div class="sos"><span><b>112</b>Emergency</span><span><b>181</b>Women</span><span><b>1098</b>Children</span><span><b>1930</b>Cyber fraud</span><span><b>14567</b>Elders</span><span><b>15100</b>Free legal aid</span></div>
+  <div class="sos"><span><b>112</b><i data-i18n="sos1">Emergency</i></span><span><b>181</b><i data-i18n="sos2">Women</i></span><span><b>1098</b><i data-i18n="sos3">Children</i></span><span><b>1930</b><i data-i18n="sos4">Cyber fraud</i></span><span><b>14567</b><i data-i18n="sos5">Elders</i></span><span><b>15100</b><i data-i18n="sos6">Free legal aid</i></span></div>
 </div></section>
 
 <style>
-.finder{display:grid;grid-template-columns:340px minmax(0,1fr);gap:24px;padding:26px 0 40px}
+.finder{display:grid;grid-template-columns:340px minmax(0,1fr);gap:24px;padding:26px 18px 40px}
 @media(max-width:860px){.finder{grid-template-columns:minmax(0,1fr)}}
 .list{display:flex;flex-direction:column;gap:6px;max-height:900px;overflow:auto;padding-right:4px}
 @media(max-width:860px){.list{max-height:340px}}
@@ -118,26 +125,26 @@ td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
 </style>
 <section class="band tint" id="state"><div class="wrap">
   <h2 id="stH">Laws specific to your state</h2>
-  <p class="lead">Central laws (BNS, BNSS, BSA, PWDVA, POCSO, Hindu Marriage Act and others) apply everywhere in India. On top of them, each state has its own rent, land, police and special crime laws. Pick your state in the search bar above.</p>
+  <p class="lead" data-i18n="stLead">Central laws (BNS, BNSS, BSA, PWDVA, POCSO, Hindu Marriage Act and others) apply everywhere in India. On top of them, each state has its own rent, land, police and special crime laws. Pick your state in the search bar above.</p>
   <div class="cards" id="stCards"></div>
 </div></section>
 
 <section class="band" id="convert"><div class="wrap">
-  <h2>Old section → new section</h2>
-  <p class="lead">Police papers, older judgments and many people still quote IPC/CrPC numbers. Offences committed before 1 July 2024 are still tried under the old law; anything after that falls under the new codes. Type a section number or a word.</p>
+  <h2 data-i18n="cvH">Old section → new section</h2>
+  <p class="lead" data-i18n="cvLead">Police papers, older judgments and many people still quote IPC/CrPC numbers. Offences committed before 1 July 2024 are still tried under the old law; anything after that falls under the new codes. Type a section number or a word.</p>
   <div class="cv"><input id="cq" type="search" placeholder="e.g. 420, 498A, 154, 65B, bail" aria-label="Search old or new section"></div>
-  <div class="scroll"><table class="stack" id="ctab"><thead><tr><th>Old law</th><th>New law</th><th>Subject</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack" id="ctab"><thead><tr><th data-i18n="cvTh1">Old law</th><th data-i18n="cvTh2">New law</th><th data-i18n="cvTh3">Subject</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
 <section class="band tint" id="rights"><div class="wrap">
-  <h2>Know your rights: words you will hear</h2>
-  <p class="lead">Plain-language meanings of the terms police, lawyers and courts use.</p>
+  <h2 data-i18n="rtH">Know your rights: words you will hear</h2>
+  <p class="lead" data-i18n="rtLead">Plain-language meanings of the terms police, lawyers and courts use.</p>
   <div class="cards" id="gl"></div>
 </div></section>
 
 <section class="band" id="help"><div class="wrap">
-  <h2>Helplines and official portals</h2>
-  <p class="lead">Free, government-run. Save these in your phone.</p>
+  <h2 data-i18n="hpH">Helplines and official portals</h2>
+  <p class="lead" data-i18n="hpLead">Free, government-run. Save these in your phone.</p>
   <div class="cards" id="hp"></div>
 </div></section>
 
@@ -147,8 +154,8 @@ td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
 .foot a{color:#ffc58f}
 </style>
 <footer class="foot"><div class="wrap">
-  <p><b>Not legal advice.</b> Nyay Sahayak is a general information guide for beginners, not a lawyer. Laws, section numbers and limits change through amendments and court rulings. Always check the bare text on <a href="https://www.indiacode.nic.in">indiacode.nic.in</a> and talk to an advocate or your District Legal Services Authority (free for women, children, SC/ST persons, people in custody and those under the income limit) before acting.</p>
-  <p>Information current to the best of our knowledge as of December 2026. If a helpline or portal does not work, dial 112.</p>
+  <p data-i18n="ft1"><b>Not legal advice.</b> Nyay Sahayak is a general information guide for beginners, not a lawyer. Laws, section numbers and limits change through amendments and court rulings. Always check the bare text on <a href="https://www.indiacode.nic.in">indiacode.nic.in</a> and talk to an advocate or your District Legal Services Authority (free for women, children, SC/ST persons, people in custody and those under the income limit) before acting.</p>
+  <p data-i18n="ft2">Information current to the best of our knowledge as of December 2026. If a helpline or portal does not work, dial 112.</p>
 </div></footer>
 
 <script>
@@ -342,88 +349,115 @@ const H=[["112","Emergency Response Support System: police, fire, ambulance (all
 
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const EN={cnt1:"matching situation",cntN:"matching situations",none:"No match. Try simpler words, or pick a category.",try:"Try:",ph:"Search: dowry, cheque bounce, divorce, theft, stalking…",cph:"e.g. 420, 498A, 154, 65B, bail",laws:"Laws and sections that apply",thLaw:"Law",thSec:"Section",thOld:"Old section",thWhat:"What it covers",todo:"What to do now",where:"Where to go",evid:"Evidence to keep",tl:"Time limit",call:"Call",copy:"Copy this guide",link:"Copy link",copied:"Copied",nocopy:"Copy not allowed here",disc:"General information, not legal advice. Every case turns on its facts. Talk to an advocate or the District Legal Services Authority (15100) before filing.",stPick:"Select your state in the search bar to see state laws that also apply.",stNone:"No special {s} law changes the central law for this situation. The central sections above apply.",stAlso:"Also applies in {s}",stH0:"Laws specific to your state",stH:"Laws specific to {s}",chooseH:"Choose a state",chooseP:"Use the state menu at the top to see that state's rent, land, police and special laws.",latestH:"Check the latest",latestP:"State laws are amended often. Verify on indiacode.nic.in or the state law department site.",portals:"Portals",actNote:"",allIndia:"All India"};
+const TRY={en:["pati maar peet","cheque bounce","UPI fraud","zameen par kabza","dahej","bail"],hi:["पति मारपीट","चेक बाउंस","UPI फ़्रॉड","ज़मीन पर कब्ज़ा","दहेज","ज़मानत"],bn:["স্বামী মারধর","চেক বাউন্স","UPI প্রতারণা","জমি জবরদখল","পণ","জামিন"]};
+const STATIC={};for(const el of document.querySelectorAll("[data-i18n]"))STATIC[el.dataset.i18n]=el.innerHTML;
+const CACHE={};let L="en",T=null;
+const u=(k,s)=>{let v=(T&&T.ui[k])||EN[k]||STATIC[k]||"";return s?v.replace("{s}",s):v};
+const ti=x=>(T&&T.inc[x.id])||{};
+const f=(x,k)=>ti(x)[k]||x[k];
+const lawD=(x,i)=>(ti(x).l&&ti(x).l[i])||x.l[i][3];
+const catN=c=>T?T.cats[CATS.indexOf(c)]||c:c;
+const tagN=t=>(T&&T.tag[t])||TAGN[t];
+const stN=s=>s==="All India"?u("allIndia"):s;
 let cat="All",cur=null,state="All India";
-try{state=localStorage.getItem("ns-state")||"All India"}catch(e){}
-if(!S[state])state="All India";
+try{state=localStorage.getItem("ns-state")||"All India";L=localStorage.getItem("ns-lang")||"en"}catch(e){}
+if(!S[state])state="All India";if(!TRY[L])L="en";
 
-$("#st").innerHTML=Object.keys(S).map(s=>`<option ${s===state?"selected":""}>${s}</option>`).join("");
-$("#chips").innerHTML=CATS.map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join("");
-$("#try").innerHTML="Try: "+["pati maar peet","cheque bounce","UPI fraud","zameen par kabza","dahej","bail"].map(t=>`<button data-t="${t}">${t}</button>`).join("");
+function chrome(){
+  document.documentElement.lang=L;
+  for(const el of document.querySelectorAll("[data-i18n]")){const k=el.dataset.i18n;el.innerHTML=(T&&T.ui[k])||STATIC[k]}
+  for(const b of document.querySelectorAll("#lang button"))b.setAttribute("aria-pressed",b.dataset.l===L);
+  $("#q").placeholder=u("ph");$("#cq").placeholder=u("cph");
+  $("#st").innerHTML=Object.keys(S).map(s=>`<option value="${s}" ${s===state?"selected":""}>${esc(stN(s))}</option>`).join("");
+  $("#chips").innerHTML=CATS.map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${c}">${esc(catN(c))}</button>`).join("");
+  $("#try").innerHTML=esc(u("try"))+" "+TRY[L].map(t=>`<button data-t="${esc(t)}">${esc(t)}</button>`).join("");
+  $("#gl").innerHTML=(T?T.g:G).map(g=>`<div class="box"><h3>${esc(g[0])}</h3><p>${esc(g[1])}</p></div>`).join("");
+  $("#hp").innerHTML=H.map((h,i)=>`<div class="box"><h3 style="color:var(--mar2);font-size:24px">${esc(h[0])}</h3><p>${esc(T?T.h[i]||h[1]:h[1])}</p></div>`).join("")+`<div class="box"><h3>${esc(u("portals"))}</h3><p>cybercrime.gov.in · edaakhil.nic.in · shebox.wcd.gov.in · nalsa.gov.in · sancharsaathi.gov.in · cms.rbi.org.in · indiacode.nic.in · ecourts.gov.in</p></div>`;
+}
+async function setLang(l){
+  if(l!=="en"&&!CACHE[l]){try{const r=await fetch(`lang/${l}.json`);if(!r.ok)throw 0;CACHE[l]=await r.json()}catch(e){l="en"}}
+  L=l;T=l==="en"?null:CACHE[l];
+  try{localStorage.setItem("ns-lang",L)}catch(e){}
+  chrome();render();renderState();if(cur)show(cur,false);
+}
 
 function score(x,q){
   if(!q)return 1;
-  const toks=q.toLowerCase().split(/[^a-z0-9ऀ-ॿ]+/).filter(t=>t.length>1);
+  const toks=q.toLowerCase().split(/[^a-z0-9ऀ-ॿঀ-৿]+/).filter(t=>t.length>1);
   if(!toks.length)return 1;
-  const T=x.t.toLowerCase(),K=x.k,L=(x.s+" "+x.l.map(l=>l.join(" ")).join(" ")).toLowerCase();
+  const tr=ti(x),T1=(x.t+" "+(tr.t||"")).toLowerCase(),K=x.k+" "+(tr.k||""),Ls=(x.s+" "+(tr.s||"")+" "+x.l.map(l=>l.join(" ")).join(" ")).toLowerCase();
   let s=0;
-  for(const t of toks){if(T.includes(t))s+=3;if(K.includes(t))s+=2;if(L.includes(t))s+=1}
+  for(const t of toks){if(T1.includes(t))s+=3;if(K.includes(t))s+=2;if(Ls.includes(t))s+=1}
   return s;
 }
 function render(){
   const q=$("#q").value.trim();
   const r=I.map(x=>[x,score(x,q)]).filter(([x,s])=>s>0&&(cat==="All"||x.c===cat)).sort((a,b)=>b[1]-a[1]).map(a=>a[0]);
-  $("#cnt").textContent=r.length?`${r.length} matching situation${r.length>1?"s":""}`:"No match. Try simpler words, or pick a category.";
-  $("#list").innerHTML=r.map(x=>`<button class="it" role="listitem" data-id="${x.id}" aria-current="${cur&&cur.id===x.id}">${esc(x.t)}<small>${esc(x.c)}</small></button>`).join("");
+  $("#cnt").textContent=r.length?`${r.length} ${u(r.length>1?"cntN":"cnt1")}`:u("none");
+  $("#list").innerHTML=r.map(x=>`<button class="it" role="listitem" data-id="${x.id}" aria-current="${cur&&cur.id===x.id}">${esc(f(x,"t"))}<small>${esc(catN(x.c))}</small></button>`).join("");
   if(r.length&&(!cur||!r.includes(cur)))show(r[0],false);
   if(!r.length){$("#det").innerHTML=""}
 }
 function stateBlock(x){
-  if(state==="All India")return `<div class="warn">Select your state in the search bar to see state laws that also apply.</div>`;
+  if(state==="All India")return `<div class="warn">${esc(u("stPick"))}</div>`;
   const tags=x.g||[];
   const rows=S[state].filter(r=>tags.includes(r[0]));
-  if(!rows.length)return `<div class="warn">No special ${esc(state)} law changes the central law for this situation. The central sections above apply.</div>`;
-  return `<div class="box stl"><h3>Also applies in ${esc(state)}</h3><ul>${rows.map(r=>`<li><b>${TAGN[r[0]]}:</b> ${esc(r[1])}</li>`).join("")}</ul></div>`;
+  if(!rows.length)return `<div class="warn">${esc(u("stNone",state))}</div>`;
+  return `<div class="box stl"><h3>${esc(u("stAlso",state))}</h3><ul>${rows.map(r=>`<li><b>${esc(tagN(r[0]))}:</b> ${esc(r[1])}</li>`).join("")}</ul></div>`;
 }
+const hDesc=n=>{const i=H.findIndex(h=>h[0]===n);if(i<0)return "";const d=T?T.h[i]||H[i][1]:H[i][1];return d.split(":")[0].split(";")[0]};
 function show(x,scroll){
   cur=x;
   for(const b of document.querySelectorAll(".it"))b.setAttribute("aria-current",b.dataset.id===x.id);
-  $("#det").innerHTML=`<div class="cat">${esc(x.c)}</div><h2>${esc(x.t)}</h2><p class="sum">${esc(x.s)}</p>
-  <div class="box"><h3>Laws and sections that apply</h3><div class="scroll"><table class="stack"><thead><tr><th>Law</th><th>Section</th><th>Old section</th><th>What it covers</th></tr></thead><tbody>${x.l.map(l=>`<tr><td>${esc(l[0])}</td><td class="new">${esc(l[1])}</td><td class="old">${esc(l[2])}</td><td>${esc(l[3])}</td></tr>`).join("")}</tbody></table></div></div>
+  const note=u("actNote");
+  $("#det").innerHTML=`<div class="cat">${esc(catN(x.c))}</div><h2>${esc(f(x,"t"))}</h2><p class="sum">${esc(f(x,"s"))}</p>
+  <div class="box"><h3>${esc(u("laws"))}</h3><div class="scroll"><table class="stack"><thead><tr><th>${esc(u("thLaw"))}</th><th>${esc(u("thSec"))}</th><th>${esc(u("thOld"))}</th><th>${esc(u("thWhat"))}</th></tr></thead><tbody>${x.l.map((l,i)=>`<tr><td>${esc(l[0])}</td><td class="new">${esc(l[1])}</td><td class="old">${esc(l[2])}</td><td>${esc(lawD(x,i))}</td></tr>`).join("")}</tbody></table></div>${note?`<p style="margin:10px 0 0;font-size:13px;color:var(--mut)">${esc(note)}</p>`:""}</div>
   ${stateBlock(x)}
   <div class="grid2" style="margin-top:18px">
-    <div class="box"><h3>What to do now</h3><ol>${x.d.map(d=>`<li>${esc(d)}</li>`).join("")}</ol></div>
+    <div class="box"><h3>${esc(u("todo"))}</h3><ol>${f(x,"d").map(d=>`<li>${esc(d)}</li>`).join("")}</ol></div>
     <div style="display:grid;gap:18px">
-      <div class="box"><h3>Where to go</h3><p style="margin:0">${esc(x.w)}</p></div>
-      <div class="box"><h3>Evidence to keep</h3><ul>${x.e.map(e=>`<li>${esc(e)}</li>`).join("")}</ul></div>
-      <div class="box"><h3>Time limit</h3><p style="margin:0">${esc(x.tl)}</p></div>
+      <div class="box"><h3>${esc(u("where"))}</h3><p style="margin:0">${esc(f(x,"w"))}</p></div>
+      <div class="box"><h3>${esc(u("evid"))}</h3><ul>${f(x,"e").map(e=>`<li>${esc(e)}</li>`).join("")}</ul></div>
+      <div class="box"><h3>${esc(u("tl"))}</h3><p style="margin:0">${esc(f(x,"tl"))}</p></div>
     </div>
   </div>
-  <div class="box" style="margin-top:18px"><h3>Call</h3><div class="hl">${x.h.map(n=>{const f=H.find(h=>h[0]===n);return `<span><b>${esc(n)}</b> ${f?esc(f[1].split(":")[0].split(";")[0]):""}</span>`}).join("")}</div></div>
-  <div class="acts"><button class="btn" id="cp">Copy this guide</button><button class="btn alt" id="sh">Copy link</button><span id="msg" style="align-self:center;font-size:14px;color:var(--mut)"></span></div>
-  <div class="warn">General information, not legal advice. Every case turns on its facts. Talk to an advocate or the District Legal Services Authority (15100) before filing.</div>`;
+  <div class="box" style="margin-top:18px"><h3>${esc(u("call"))}</h3><div class="hl">${x.h.map(n=>`<span><b>${esc(n)}</b> ${esc(hDesc(n))}</span>`).join("")}</div></div>
+  <div class="acts"><button class="btn" id="cp">${esc(u("copy"))}</button><button class="btn alt" id="sh">${esc(u("link"))}</button><span id="msg" style="align-self:center;font-size:14px;color:var(--mut)"></span></div>
+  <div class="warn">${esc(u("disc"))}</div>`;
   if(location.hash!=="#"+x.id)history.replaceState(null,"","#"+x.id);
   if(scroll&&matchMedia("(max-width:860px)").matches)$("#det").scrollIntoView({behavior:"smooth"});
 }
-function copyText(t){const m=$("#msg");navigator.clipboard.writeText(t).then(()=>m.textContent="Copied",()=>m.textContent="Copy not allowed here")}
+function copyText(t){const m=$("#msg");navigator.clipboard.writeText(t).then(()=>m.textContent=u("copied"),()=>m.textContent=u("nocopy"))}
 $("#det").addEventListener("click",e=>{
-  if(!cur)return;
-  if(e.target.id==="cp")copyText(`${cur.t}\n\n${cur.s}\n\nLAWS:\n${cur.l.map(l=>`- ${l[0]} ${l[1]}${l[2]!=="—"?` (old ${l[2]})`:""}: ${l[3]}`).join("\n")}\n\nWHAT TO DO:\n${cur.d.map((d,i)=>`${i+1}. ${d}`).join("\n")}\n\nWHERE: ${cur.w}\nTIME LIMIT: ${cur.tl}\nHELPLINES: ${cur.h.join(", ")}\n\n(General information, not legal advice. Nyay Sahayak)`);
-  if(e.target.id==="sh")copyText(location.href.split("#")[0]+"#"+cur.id);
+  if(!cur)return;const x=cur;
+  if(e.target.id==="cp")copyText(`${f(x,"t")}\n\n${f(x,"s")}\n\n${u("laws")}:\n${x.l.map((l,i)=>`- ${l[0]} ${l[1]}${l[2]!=="—"?` (${l[2]})`:""}: ${lawD(x,i)}`).join("\n")}\n\n${u("todo")}:\n${f(x,"d").map((d,i)=>`${i+1}. ${d}`).join("\n")}\n\n${u("where")}: ${f(x,"w")}\n${u("tl")}: ${f(x,"tl")}\n${u("call")}: ${x.h.join(", ")}\n\n(${u("disc")} Nyay Sahayak)`);
+  if(e.target.id==="sh")copyText(location.href.split("#")[0]+"#"+x.id);
 });
 $("#list").addEventListener("click",e=>{const b=e.target.closest(".it");if(b)show(I.find(x=>x.id===b.dataset.id),true)});
 $("#chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.dataset.c;for(const c of document.querySelectorAll(".chip"))c.setAttribute("aria-pressed",c===b);cur=null;render()});
 $("#try").addEventListener("click",e=>{const t=e.target.dataset.t;if(t){$("#q").value=t;cur=null;render()}});
 $("#q").addEventListener("input",()=>{cur=null;render()});
 $("#st").addEventListener("change",e=>{state=e.target.value;try{localStorage.setItem("ns-state",state)}catch(_){};renderState();if(cur)show(cur,false)});
+$("#lang").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&b.dataset.l!==L)setLang(b.dataset.l)});
 
 function renderState(){
-  $("#stH").textContent=state==="All India"?"Laws specific to your state":`Laws specific to ${state}`;
+  $("#stH").textContent=state==="All India"?u("stH0"):u("stH",state);
   const rows=S[state];
-  $("#stCards").innerHTML=!rows.length?`<div class="box"><h3>Choose a state</h3><p>Use the state menu at the top to see that state's rent, land, police and special laws.</p></div>`:rows.map(r=>`<div class="box"><h3>${TAGN[r[0]]}</h3><p>${esc(r[1])}</p></div>`).join("")+`<div class="box"><h3>Check the latest</h3><p>State laws are amended often. Verify on indiacode.nic.in or the state law department site.</p></div>`;
+  $("#stCards").innerHTML=!rows.length?`<div class="box"><h3>${esc(u("chooseH"))}</h3><p>${esc(u("chooseP"))}</p></div>`:rows.map(r=>`<div class="box"><h3>${esc(tagN(r[0]))}</h3><p>${esc(r[1])}</p></div>`).join("")+`<div class="box"><h3>${esc(u("latestH"))}</h3><p>${esc(u("latestP"))}</p></div>`;
 }
 function renderConv(){
   const q=$("#cq").value.trim().toLowerCase();
   const r=C.filter(c=>!q||c.join(" ").toLowerCase().includes(q));
-  $("#ctab tbody").innerHTML=r.map(c=>`<tr><td class="old">${esc(c[0])}</td><td class="new">${esc(c[1])}</td><td>${esc(c[2])}</td></tr>`).join("")||`<tr><td colspan="3">No match</td></tr>`;
+  $("#ctab tbody").innerHTML=r.map(c=>`<tr><td class="old">${esc(c[0])}</td><td class="new">${esc(c[1])}</td><td>${esc(c[2])}</td></tr>`).join("")||`<tr><td colspan="3">—</td></tr>`;
 }
 $("#cq").addEventListener("input",renderConv);
-$("#gl").innerHTML=G.map(g=>`<div class="box"><h3>${esc(g[0])}</h3><p>${esc(g[1])}</p></div>`).join("");
-$("#hp").innerHTML=H.map(h=>`<div class="box"><h3 style="color:var(--mar2);font-size:24px">${esc(h[0])}</h3><p>${esc(h[1])}</p></div>`).join("")+`<div class="box"><h3>Portals</h3><p>cybercrime.gov.in · edaakhil.nic.in · shebox.wcd.gov.in · nalsa.gov.in · sancharsaathi.gov.in · cms.rbi.org.in · indiacode.nic.in · ecourts.gov.in</p></div>`;
 
 const h0=location.hash.slice(1);const fromHash=I.find(x=>x.id===h0);
-render();if(fromHash)show(fromHash,false);
+chrome();render();if(fromHash)show(fromHash,false);
 window.addEventListener("hashchange",()=>{const x=I.find(i=>i.id===location.hash.slice(1));if(x&&x!==cur)show(x,true)});
 renderState();renderConv();
+if(L!=="en")setLang(L);
 }
 </script>
 </body>
