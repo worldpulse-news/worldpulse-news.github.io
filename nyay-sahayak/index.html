@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyay Sahayak — Indian legal guide</title>
+<meta name="claude:search" content="A searchable legal first-aid guide for Indian law. A person types what happened, such as a theft, domestic violence, divorce, cheque bounce or online fraud, and sees the matching sections of BNS, BNSS and BSA alongside the old IPC and CrPC numbers, first steps, evidence, time limits and helplines. It also has a state-law filter, an IPC to BNS section converter and a know-your-rights glossary. Styled like a legal reference handbook in maroon and white.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14100f);--ink:light-dark(#1b1717,#f2ecea);--mut:light-dark(#5d5555,#b7acaa);--line:light-dark(#e6dfdd,#3a302e);--card:light-dark(#faf6f5,#1e1817);--mar:#7a1f2b;--mar2:light-dark(#7a1f2b,#e48b97);--teal:light-dark(#1f5a66,#7cc3cf);--acc:#e8731a;--tint:light-dark(#f6e8ea,#2c1a1d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.1;margin:0}
+a{color:var(--teal)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+button,input,select{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-size:12px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{background:#5c1520;color:#fff}
+.top .wrap{display:flex;gap:14px;align-items:center;justify-content:space-between;padding-block:10px;flex-wrap:wrap}
+.brand{display:flex;gap:10px;align-items:center;font-weight:600}
+.brand b{font-family:"Source Serif 4",serif;font-size:21px}
+.nav{display:flex;gap:16px;flex-wrap:wrap}
+.nav a{color:#fff;opacity:.88;text-decoration:none;font-size:14px}
+.nav a:hover{opacity:1;text-decoration:underline}
+</style>
+<header class="top"><div class="wrap">
+  <div class="brand"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M16 4v24M9 28h14M6 9h20"/><path d="M6 9l-4 9h8zM26 9l-4 9h8z"/></g><circle cx="16" cy="5" r="2" fill="#e8731a"/></svg><b>Nyay Sahayak</b><span style="opacity:.75;font-size:13px">legal first-aid for India</span></div>
+  <nav class="nav"><a href="#finder">Find my law</a><a href="#state">State laws</a><a href="#convert">IPC → BNS</a><a href="#rights">Know your rights</a><a href="#help">Helplines</a></nav>
+</div></header>
+
+<style>
+.hero{background:var(--mar);color:#fff;padding:34px 0 26px}
+.hero h1{font-size:clamp(32px,5vw,50px);max-width:22ch}
+.hero p{max-width:62ch;opacity:.92;margin:10px 0 18px}
+.sbox{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:10px;max-width:880px}
+.sbox input,.sbox select{height:52px;border-radius:10px;border:0;padding:0 16px;background:#fff;color:#1b1717}
+.sbox input{font-size:17px}
+@media(max-width:640px){.sbox{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;border-radius:99px;padding:8px 14px;min-height:40px;cursor:pointer;font-size:14px}
+.chip[aria-pressed=true]{background:#fff;color:var(--mar);border-color:#fff;font-weight:600}
+.sos{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;font-size:14px}
+.sos span{background:rgba(0,0,0,.22);border-radius:8px;padding:6px 10px}
+.sos b{color:#ffc58f;margin-right:4px}
+.try{font-size:14px;opacity:.9;margin-top:10px}
+.try button{background:none;border:0;color:#ffd7b0;text-decoration:underline;cursor:pointer;padding:4px;font-size:14px}
+</style>
+<section class="hero" id="finder"><div class="wrap">
+  <h1>What happened? Find the law that applies.</h1>
+  <p>Describe the incident in simple words, in English or Hinglish (e.g. <i>“pati maar peet karta hai”</i>, <i>“UPI fraud”</i>, <i>“zameen par kabza”</i>). You get the relevant sections of the new codes (BNS, BNSS, BSA) and the old IPC/CrPC numbers they replaced on 1 July 2024, what to do first, where to go and what evidence to keep.</p>
+  <div class="sbox">
+    <input id="q" type="search" placeholder="Search: dowry, cheque bounce, divorce, theft, stalking…" aria-label="Describe your incident" autocomplete="off">
+    <select id="st" aria-label="Your state or UT"></select>
+  </div>
+  <div class="try" id="try">Try:</div>
+  <div class="chips" id="chips" role="group" aria-label="Category"></div>
+  <div class="sos"><span><b>112</b>Emergency</span><span><b>181</b>Women</span><span><b>1098</b>Children</span><span><b>1930</b>Cyber fraud</span><span><b>14567</b>Elders</span><span><b>15100</b>Free legal aid</span></div>
+</div></section>
+
+<style>
+.finder{display:grid;grid-template-columns:340px minmax(0,1fr);gap:24px;padding:26px 0 40px}
+@media(max-width:860px){.finder{grid-template-columns:minmax(0,1fr)}}
+.list{display:flex;flex-direction:column;gap:6px;max-height:900px;overflow:auto;padding-right:4px}
+@media(max-width:860px){.list{max-height:340px}}
+.cnt{font-size:13px;color:var(--mut);margin-bottom:8px}
+.it{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;color:var(--ink);min-height:44px}
+.it small{display:block;color:var(--mut);font-size:13px}
+.it[aria-current=true]{border-color:var(--mar2);background:var(--tint)}
+.det h2{font-size:clamp(26px,3.4vw,36px);color:var(--mar2)}
+.cat{font-size:13px;color:var(--teal);font-weight:600}
+.sum{font-size:17px;margin:10px 0 18px;max-width:72ch}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:980px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.box{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--bg)}
+.box h3{font-size:19px;margin-bottom:10px}
+.box ol,.box ul{margin:0;padding-left:20px}.box li{margin-bottom:6px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;border-bottom:2px solid var(--line);padding:6px 8px}
+td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
+.new{font-weight:600;color:var(--mar2);white-space:nowrap}
+.old{color:var(--mut);white-space:nowrap}
+.warn{background:var(--tint);border-left:4px solid var(--acc);padding:12px 14px;border-radius:8px;font-size:14.5px;margin-top:18px}
+.stl{margin-top:18px}
+.stl li b{color:var(--teal)}
+.hl{display:flex;flex-wrap:wrap;gap:8px}
+.hl span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:14px}
+.hl b{color:var(--mar2)}
+.acts{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.btn{background:var(--mar);color:#fff;border:0;border-radius:8px;padding:10px 16px;min-height:44px;cursor:pointer;font-weight:600}
+.btn.alt{background:transparent;color:var(--mar2);border:1px solid var(--mar2)}
+</style>
+<main class="wrap finder">
+  <div><div class="cnt" id="cnt"></div><div class="list" id="list" role="list"></div></div>
+  <article class="det" id="det" aria-live="polite"></article>
+</main>
+
+<style>
+.band{padding:40px 0}
+.band.tint{background:var(--card);border-block:1px solid var(--line)}
+.band h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+.lead{color:var(--mut);max-width:70ch;margin:0 0 20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.cards .box h3{font-size:17px;margin-bottom:6px}
+.cards .box p{margin:0;font-size:15px}
+.cv{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.cv input{height:48px;border-radius:8px;border:1px solid var(--line);padding:0 14px;background:var(--bg);color:var(--ink);width:min(420px,100%)}
+</style>
+<section class="band tint" id="state"><div class="wrap">
+  <h2 id="stH">Laws specific to your state</h2>
+  <p class="lead">Central laws (BNS, BNSS, BSA, PWDVA, POCSO, Hindu Marriage Act and others) apply everywhere in India. On top of them, each state has its own rent, land, police and special crime laws. Pick your state in the search bar above.</p>
+  <div class="cards" id="stCards"></div>
+</div></section>
+
+<section class="band" id="convert"><div class="wrap">
+  <h2>Old section → new section</h2>
+  <p class="lead">Police papers, older judgments and many people still quote IPC/CrPC numbers. Offences committed before 1 July 2024 are still tried under the old law; anything after that falls under the new codes. Type a section number or a word.</p>
+  <div class="cv"><input id="cq" type="search" placeholder="e.g. 420, 498A, 154, 65B, bail" aria-label="Search old or new section"></div>
+  <div class="scroll"><table class="stack" id="ctab"><thead><tr><th>Old law</th><th>New law</th><th>Subject</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band tint" id="rights"><div class="wrap">
+  <h2>Know your rights: words you will hear</h2>
+  <p class="lead">Plain-language meanings of the terms police, lawyers and courts use.</p>
+  <div class="cards" id="gl"></div>
+</div></section>
+
+<section class="band" id="help"><div class="wrap">
+  <h2>Helplines and official portals</h2>
+  <p class="lead">Free, government-run. Save these in your phone.</p>
+  <div class="cards" id="hp"></div>
+</div></section>
+
+<style>
+.foot{background:#2a0b10;color:#f1dfe1;padding:26px 0;font-size:14px}
+.foot p{max-width:80ch;margin:0 0 8px}
+.foot a{color:#ffc58f}
+</style>
+<footer class="foot"><div class="wrap">
+  <p><b>Not legal advice.</b> Nyay Sahayak is a general information guide for beginners, not a lawyer. Laws, section numbers and limits change through amendments and court rulings. Always check the bare text on <a href="https://www.indiacode.nic.in">indiacode.nic.in</a> and talk to an advocate or your District Legal Services Authority (free for women, children, SC/ST persons, people in custody and those under the income limit) before acting.</p>
+  <p>Information current to the best of our knowledge as of December 2026. If a helpline or portal does not work, dial 112.</p>
+</div></footer>
+
+<script>
+{
+const CATS=["All","Violence & threats","Women's safety","Family & marriage","Children","Property & money","Cyber","Land & housing","Elders","Police, arrest & courts","Consumer & work","Accidents & health"];
+
+/* incident data: t title, c category, k keywords, s summary, g state-law tags, l laws [act, new section, old section, what it covers], d steps, w where to go, e evidence, tl time limits, h helplines */
+const I=[
+{id:"assault",t:"Someone beat me / physical assault",c:"Violence & threats",k:"assault beat beating hit slap punch fight maar peet marpeet jhagda injury hurt chot attack padosi neighbour",s:"Physically attacking someone is an offence. How serious it is depends on the injury (simple or grievous) and whether a weapon was used.",g:["crime"],
+l:[["BNS","115(2)","IPC 323","Voluntarily causing hurt (simple injury)"],["BNS","117(2)","IPC 325","Grievous hurt: fracture, loss of sight or hearing, disfigurement, etc."],["BNS","118(1)","IPC 324","Hurt with a dangerous weapon (knife, rod, acid, fire)"],["BNS","126(2)","IPC 341","Wrongful restraint (stopping someone's way)"],["BNS","351","IPC 506","Criminal intimidation (threats alongside the attack)"],["BNS","3(5)","IPC 34","Common intention, when several people attack together"],["BNSS","173","CrPC 154","Register an FIR for cognizable offences"],["BNSS","174","CrPC 155","Simple hurt is non-cognizable: police record an NCR and the Magistrate allows investigation"]],
+d:["Get medical help first. Ask the government hospital for an MLC (medico-legal certificate). It is your strongest proof.","Go to the police station of the area where it happened and give a written complaint. Keep a copy stamped with the date.","If the injury is serious (fracture, weapon), insist on an FIR. For simple hurt the police may give an NCR. Keep its number.","Note the names and phone numbers of witnesses, and save any CCTV or phone video quickly, before it is overwritten.","If police do nothing, write to the SP or approach the Magistrate (see 'Police refusing FIR')."],
+w:"Local police station → Judicial Magistrate (First Class) of the area",e:["MLC / medical reports and X-rays","Photos of injuries (with date)","CCTV / mobile video","Witness names and numbers","Torn clothes or the weapon, if any"],tl:"Report as soon as possible. Delay is not fatal, but unexplained delay weakens the case.",h:["112","102/108"]},
+{id:"murder",t:"Attempt to murder / attack with weapon",c:"Violence & threats",k:"attempt murder kill qatl hatya jaan se marne goli gun shot knife chaku stab weapon",s:"An attack meant to kill, or likely to kill, is one of the most serious offences. It is cognizable and non-bailable, so the police must register an FIR.",g:["crime"],
+l:[["BNS","109","IPC 307","Attempt to murder"],["BNS","110","IPC 308","Attempt to commit culpable homicide"],["BNS","118(2)","IPC 326","Grievous hurt by dangerous weapon"],["BNS","124","IPC 326A/326B","Acid attack (minimum 10 years)"],["Arms Act, 1959","25 / 27","—","Illegal weapon possession or use"],["BNSS","396","CrPC 357A","Victim compensation scheme"],["BNSS","397","CrPC 357C","Free first aid and treatment at all hospitals, private included"]],
+d:["Call 112 and get the injured person to the nearest hospital. Hospitals cannot refuse emergency treatment for police formalities.","Police must register an FIR. Ask for a free copy.","Give a clear statement naming the attacker(s) if known, the weapon, and the time.","If you face further threats, ask for police protection and inform the SP in writing.","Apply to the District Legal Services Authority for victim compensation."],
+w:"Police station / 112 → Sessions Court (trial)",e:["Medical record and MLC","Weapon or its description","CCTV, call records, threat messages","Witnesses"],tl:"No limitation for such serious offences, but report immediately.",h:["112","108"]},
+{id:"death",t:"Death in the family looks suspicious / unnatural",c:"Violence & threats",k:"death murder suspicious unnatural maut hatya suicide atmahatya postmortem inquest poison",s:"When a death is sudden, violent or suspicious, police must hold an inquest and send the body for post-mortem. If it is a murder or abetted suicide, criminal sections apply.",g:["crime"],
+l:[["BNS","103(1)","IPC 302","Murder"],["BNS","105","IPC 304","Culpable homicide not amounting to murder"],["BNS","106(1)","IPC 304A","Death by negligence"],["BNS","108","IPC 306","Abetment of suicide"],["BNS","80","IPC 304B","Dowry death (woman, within 7 years of marriage)"],["BNSS","194","CrPC 174","Police inquest into unnatural death"],["BNSS","196","CrPC 176","Magistrate's inquiry (mandatory for a woman's death within 7 years of marriage)"]],
+d:["Inform the police at once. Do not clean the place or move the body.","Ask for a post-mortem. You may request videography and that a panel of doctors conduct it.","Give a written statement with your suspicions (dowry demands, threats, quarrels).","Collect the deceased's phone, diaries and messages, and hand them to police with a receipt.","If police treat it as 'natural' despite evidence, approach the Magistrate or the High Court."],
+w:"Police station → Executive / Judicial Magistrate",e:["Post-mortem report","Chats, letters, call records","Medical history","Witnesses to quarrels or demands"],tl:"Immediately. Evidence is lost within hours.",h:["112"]},
+{id:"threat",t:"Getting threats / extortion / blackmail",c:"Violence & threats",k:"threat dhamki dhamkana blackmail extortion vasooli hafta ransom phone call jaan se maarne ki dhamki warning goons",s:"Threatening to harm you, your family, property or reputation is criminal intimidation. Forcing you to pay money through fear is extortion.",g:["crime"],
+l:[["BNS","351(2)/(3)","IPC 506","Criminal intimidation (up to 7 years if the threat is of death or grievous hurt)"],["BNS","351(4)","IPC 507","Anonymous threats"],["BNS","308","IPC 383–389","Extortion"],["BNS","352","IPC 504","Intentional insult to provoke breach of peace"],["BNS","111 / 112","—","Organised crime and petty organised crime (gangs)"],["BNSS","126","CrPC 107","Security for keeping the peace (preventive action against the person)"]],
+d:["Do not delete calls or messages. Take screenshots and back them up.","Give a written complaint to police with the numbers and dates.","If the threat is to life, ask police to act under BNSS 126 (security for keeping the peace).","Do not pay. If you have already paid, keep the transaction proof."],
+w:"Police station; for online threats also cybercrime.gov.in",e:["Call recordings, screenshots, voice notes","Phone numbers and dates","Payment proof (if extorted)"],tl:"As soon as possible.",h:["112","1930"]},
+{id:"theft",t:"Theft / chain or phone snatching / vehicle stolen",c:"Property & money",k:"theft chori chor stolen snatching chain phone mobile bike car vehicle scooter purse wallet loot pickpocket",s:"Taking movable property without consent is theft. Snatching is now a separate offence. Many states allow an e-FIR online for theft of a vehicle or phone.",g:["crime"],
+l:[["BNS","303(2)","IPC 379","Theft"],["BNS","304","new","Snatching (chain, phone, bag)"],["BNS","305","IPC 380","Theft in a house, vehicle or place of worship"],["BNS","306","IPC 381","Theft by a clerk or servant"],["BNS","317","IPC 411","Dishonestly receiving stolen property"],["BNSS","173(1)","CrPC 154","FIR can be filed electronically (e-FIR). Sign it within 3 days."]],
+d:["File an FIR or e-FIR on your state police website or app. For a phone, also block it on the CEIR portal (sancharsaathi.gov.in).","For a vehicle, inform your insurer within the period your policy says, and give them the FIR copy.","Block bank cards, UPI and SIM at once.","Keep the FIR copy. You need it for insurance, a duplicate SIM and new documents."],
+w:"Police station / state e-FIR portal; Sanchar Saathi (CEIR) for phones",e:["Bill, IMEI or chassis number","RC / invoice","CCTV","FIR copy"],tl:"Report the same day. Insurers can reject late claims.",h:["112"]},
+{id:"robbery",t:"Robbery / dacoity / house break-in",c:"Property & money",k:"robbery dacoity daka loot burglary break in house broken lock ghar mein chori sendh",s:"Theft with force or threat is robbery. Five or more persons robbing together is dacoity. Breaking into a house is house-breaking.",g:["crime"],
+l:[["BNS","309","IPC 390–392","Robbery"],["BNS","310","IPC 395","Dacoity"],["BNS","331","IPC 453–458","House-trespass / house-breaking"],["BNS","305","IPC 380","Theft in a dwelling house"],["BNS","329","IPC 441–448","Criminal trespass"]],
+d:["Do not touch the scene. Call 112 so fingerprints can be lifted.","Make a list of stolen items with bills or photos.","Ask for the FIR copy and the investigating officer's name and number."],
+w:"Police station",e:["List of stolen items with bills","CCTV","Photos of the broken lock or door"],tl:"Immediately.",h:["112"]},
+{id:"cheating",t:"Cheated / fraud / money taken and not returned",c:"Property & money",k:"cheating fraud dhokha dhokhadhadi 420 paisa wapas nahi loan udhaar business partner job fraud visa agent investment scam ponzi chit fund",s:"Lying to make you hand over money or property is cheating. Misusing money that was entrusted to you is criminal breach of trust. Plain non-repayment of a loan is usually a civil matter for a recovery suit.",g:["crime"],
+l:[["BNS","318(4)","IPC 420","Cheating and dishonestly inducing delivery of property"],["BNS","319","IPC 419","Cheating by impersonation"],["BNS","316","IPC 405/406","Criminal breach of trust"],["BNS","336 / 340","IPC 465 / 471","Forgery; using a forged document"],["BNS","61","IPC 120B","Criminal conspiracy"],["CPC","Order XXXVII","—","Summary suit for money recovery on written documents"],["BUDS Act, 2019","—","—","Banning of Unregulated Deposit Schemes (Ponzi / chit fraud)"]],
+d:["Collect all proof: agreements, receipts, bank transfers, WhatsApp chats.","If there was deceit from the start, file a police complaint for cheating. Since punishment is up to 7 years, police may hold a preliminary enquiry for up to 14 days (BNSS 173(3)).","For a loan simply not repaid, send a legal notice, then file a civil recovery suit within 3 years.","For large scams, approach the state Economic Offences Wing (EOW)."],
+w:"Police station / EOW → Magistrate; civil court for recovery",e:["Agreement / promissory note","Bank statements, UPI records","Chats and call recordings","Witnesses to payment"],tl:"Civil recovery: 3 years from when payment was due (Limitation Act).",h:["112","1930"]},
+{id:"cheque",t:"Cheque bounced",c:"Property & money",k:"cheque bounce dishonour 138 check return insufficient funds",s:"A cheque given for a debt that bounces is a criminal offence under Section 138 of the Negotiable Instruments Act, but only if you follow the strict timeline.",g:[],
+l:[["NI Act, 1881","138","—","Dishonour of cheque: up to 2 years and/or twice the cheque amount"],["NI Act","141","—","Company directors are liable too"],["NI Act","143A","—","Court can order interim compensation up to 20%"],["NI Act","148","—","20% deposit can be ordered at the appeal stage"],["BNS","318","IPC 420","Cheating, if there was deceit from the start"]],
+d:["Present the cheque within its validity (3 months from the date on it).","After the bank's return memo, send a legal notice demanding payment within 30 days.","Give the drawer 15 days from receiving the notice to pay.","If unpaid, file a complaint before the Magistrate within 1 month after those 15 days end."],
+w:"Judicial Magistrate where your bank branch is located",e:["Original cheque","Bank return memo","Copy of the legal notice and postal / courier proof","Proof of the debt"],tl:"Notice within 30 days of the memo → 15 days to pay → complaint within 1 month. Missing these can kill the case.",h:["15100"]},
+{id:"cyberfraud",t:"Online / UPI / bank fraud",c:"Cyber",k:"online fraud upi scam bank otp card kyc phishing link paise kat gaye account hacked digital arrest fake call courier investment app",s:"Money lost through a fake call, link, OTP or 'digital arrest' scam. Speed matters most: reporting within the first hour often lets the money be frozen before it moves.",g:[],
+l:[["IT Act, 2000","66C","—","Identity theft (misusing passwords or OTPs)"],["IT Act","66D","—","Cheating by impersonation using a computer or phone"],["BNS","318 / 319","IPC 420 / 419","Cheating; cheating by impersonation"],["BNS","308","IPC 384","Extortion (fake 'digital arrest' calls)"],["RBI Circular, 6 Jul 2017","—","—","Zero liability if you report an unauthorised transaction within 3 working days"]],
+d:["Call 1930 immediately, or report at cybercrime.gov.in. Note the acknowledgement number.","Call your bank's fraud line and block the card or UPI. Ask them to raise a chargeback or dispute.","Give the bank a written complaint within 3 working days to keep zero-liability protection.","No police or court ever 'arrests' anyone by video call. Hang up and report.","If the bank doesn't resolve it in 30 days, complain to the RBI Ombudsman (cms.rbi.org.in)."],
+w:"1930 / cybercrime.gov.in → Cyber police station → Bank → RBI Ombudsman",e:["SMS and transaction IDs","Screenshots of calls, links and chats","Bank statement","Fraudster's number / UPI ID"],tl:"Golden hour: report within 1 hour if possible; to the bank within 3 working days.",h:["1930"]},
+{id:"cyberharass",t:"Morphed photos / sextortion / fake profile / online harassment",c:"Cyber",k:"morphed photo nude leak sextortion fake profile instagram facebook whatsapp troll abuse online harassment video viral blackmail obscene",s:"Sharing private images without consent, creating fake profiles or blackmailing with intimate content are serious offences. Platforms must remove non-consensual intimate images within 24 hours of a complaint.",g:["women"],
+l:[["IT Act","66E","—","Violation of privacy (capturing or sharing private images)"],["IT Act","67 / 67A","—","Publishing obscene or sexually explicit material"],["IT Act","67B","—","Child sexual abuse material (also POCSO)"],["BNS","77","IPC 354C","Voyeurism"],["BNS","78","IPC 354D","Stalking, including online monitoring"],["BNS","356","IPC 499/500","Defamation"],["BNS","308","IPC 384","Extortion / sextortion"],["IT Rules, 2021","Rule 3(2)(b)","—","Platform must remove intimate images within 24 hours"]],
+d:["Do not pay or negotiate with a blackmailer. Stop replying, but don't delete the chats.","Take screenshots with URLs, profile links and dates.","Report on cybercrime.gov.in (it has a 'women/child' section that allows anonymous reports).","Report to the platform's grievance officer, and use StopNCII.org to block intimate images from spreading.","File a complaint at the cyber police station."],
+w:"cybercrime.gov.in → Cyber police → Platform grievance officer",e:["Screenshots with URL and time","Profile links / usernames","Payment demands"],tl:"Immediately; platforms must act within 24 hours.",h:["1930","181"]},
+{id:"dv",t:"Domestic violence by husband or in-laws",c:"Women's safety",k:"domestic violence husband pati sasural in laws maar peet ghar se nikal cruelty torture abuse beating wife ghar 498a gharelu hinsa",s:"A woman facing physical, emotional, verbal, sexual or economic abuse at home can get civil protection under the DV Act (protection, residence, money) and can also file a criminal case for cruelty.",g:["family","women"],
+l:[["PWDVA, 2005","12","—","Application to the Magistrate for relief"],["PWDVA","18","—","Protection order (stop violence, contact)"],["PWDVA","19","—","Residence order: right to stay in the shared household"],["PWDVA","20","—","Monetary relief (expenses, medical, loss of earnings)"],["PWDVA","21 / 22","—","Temporary custody of children; compensation"],["BNS","85 / 86","IPC 498A","Cruelty by husband or relatives (up to 3 years)"],["BNS","115 / 117","IPC 323 / 325","Hurt / grievous hurt"],["BNSS","144","CrPC 125","Maintenance"]],
+d:["If you are in danger now, call 112 or 181.","Meet the Protection Officer (in the district Women & Child office) or a service provider. They will record a Domestic Incident Report (DIR) for free.","File a DV Act application before the Magistrate. You can ask for an ex-parte interim order right away (Section 23).","You may also file a police complaint for cruelty (BNS 85) separately.","Get free legal aid from the District Legal Services Authority. Women are entitled to it irrespective of income.","One Stop Centres (Sakhi) give shelter, medical, police and legal help in one place."],
+w:"Protection Officer / One Stop Centre / Police → Judicial Magistrate; Family Court",e:["Medical records, photos of injuries","Messages, call recordings","Neighbours / relatives as witnesses","Bank records (if money was withheld)"],tl:"No fixed limit for a DV Act application (it covers continuing abuse).",h:["181","112","15100"]},
+{id:"dowry",t:"Dowry demand / dowry harassment",c:"Women's safety",k:"dowry dahej demand car cash gold harassment sasural taunts dahej pratadna",s:"Giving, taking or demanding dowry is a crime. Harassment for dowry is cruelty. If a woman dies unnaturally within 7 years of marriage after dowry harassment, it is presumed to be a dowry death.",g:["family","women"],
+l:[["Dowry Prohibition Act, 1961","3","—","Giving or taking dowry (min. 5 years)"],["Dowry Prohibition Act","4","—","Demanding dowry (6 months to 2 years)"],["BNS","85 / 86","IPC 498A","Cruelty, including harassment for dowry"],["BNS","80","IPC 304B","Dowry death (min. 7 years, up to life)"],["BSA","118","Evidence Act 113B","Presumption of dowry death"],["BSA","117","Evidence Act 113A","Presumption of abetment of suicide of a married woman"]],
+d:["Keep a record of every demand: date, who demanded, what was asked.","Complain to the police, the Dowry Prohibition Officer, or the State Women's Commission.","Your stridhan (gifts, jewellery) belongs to you. You can demand it back, and refusing can be criminal breach of trust (BNS 316).","Consider a DV Act application for protection and residence."],
+w:"Police station / Dowry Prohibition Officer / State Women's Commission",e:["List of gifts and stridhan with photos / bills","Messages of demands","Wedding expense records","Witnesses"],tl:"Report early; dowry presumptions apply within 7 years of marriage.",h:["181","112"]},
+{id:"divorce",t:"Divorce / separation",c:"Family & marriage",k:"divorce talaq separation alag rehna mutual consent khula judicial separation shaadi todna cruelty desertion",s:"The law that applies depends on your religion and how you married. Divorce can be by mutual consent (faster) or contested on grounds like cruelty, desertion or adultery.",g:["family"],
+l:[["Hindu Marriage Act, 1955","13B","—","Mutual consent divorce (after 1 year of separation; 6-month wait can be waived)"],["HMA","13","—","Contested divorce: cruelty, desertion (2 yrs), conversion, mental disorder, etc."],["HMA","10 / 9","—","Judicial separation / restitution of conjugal rights"],["HMA","24 / 25 / 26","—","Interim maintenance, permanent alimony, child custody"],["Special Marriage Act, 1954","27 / 28","—","Divorce for court / inter-faith marriages"],["Dissolution of Muslim Marriages Act, 1939","2","—","Grounds on which a Muslim wife can seek divorce"],["Indian Divorce Act, 1869","10 / 10A","—","Divorce for Christians"],["Parsi Marriage and Divorce Act, 1936","32 / 32B","—","Divorce for Parsis"],["Family Courts Act, 1984","7","—","Family Court jurisdiction"]],
+d:["Try mediation first. Family Courts send most cases to free mediation centres.","For mutual consent, both file a joint petition. A second motion follows after 6 months, which the court can waive.","For contested divorce, file where you married, where the respondent lives, or where you last lived together. A wife may also file where she lives now.","Claim interim maintenance and litigation expenses at the start (HMA 24). Both sides must file an asset and income affidavit (Rajnesh v. Neha, 2020).","Usually no divorce petition can be filed within 1 year of marriage (HMA 14), except in exceptional hardship."],
+w:"Family Court (or District Court where none exists)",e:["Marriage certificate / photos","Proof of income of both","Evidence of cruelty / desertion"],tl:"Mutual consent: 1 year living separately before filing.",h:["15100"]},
+{id:"maintenance",t:"Maintenance for wife, children or parents",c:"Family & marriage",k:"maintenance kharcha nafqa alimony guzara bhatta wife children parents money support husband not paying",s:"A wife, children and parents who cannot maintain themselves can claim monthly maintenance from a person with means who neglects them, irrespective of religion.",g:["family"],
+l:[["BNSS","144","CrPC 125","Maintenance for wife, children and parents (secular, all religions)"],["HMA","24 / 25","—","Interim and permanent maintenance in matrimonial cases"],["Hindu Adoptions and Maintenance Act, 1956","18 / 20","—","Maintenance of wife, children, aged parents"],["PWDVA","20","—","Monetary relief"],["Muslim Women (Protection of Rights on Divorce) Act, 1986","3","—","Provision for divorced Muslim women. The Supreme Court (2024) held they can also claim under CrPC 125 / BNSS 144."]],
+d:["File an application before the Family Court or Magistrate where you live.","Ask for interim maintenance at once. Courts often grant it from the date of application.","Both parties must file an income and asset affidavit.","If payments stop, file for recovery. The court can issue a warrant and send the defaulter to jail for each month unpaid."],
+w:"Family Court / Judicial Magistrate",e:["Proof of husband's / child's income (salary slips, ITR, property)","Your expenses","Children's school fees and medical bills"],tl:"Arrears beyond 1 year cannot be recovered unless applied for within 1 year of falling due.",h:["15100"]},
+{id:"custody",t:"Child custody / visitation",c:"Family & marriage",k:"child custody bachcha bacche guardianship visitation mulaqat custody fight father mother",s:"Courts decide custody on one test: the child's welfare. Neither parent has an automatic right. Young children usually stay with the mother, and the other parent typically gets visitation.",g:["family"],
+l:[["Guardians and Wards Act, 1890","7 / 17 / 25","—","Appointment of guardian; welfare of the minor; return of a ward"],["Hindu Minority and Guardianship Act, 1956","6 / 13","—","Natural guardian; welfare is paramount"],["HMA","26","—","Custody during divorce"],["PWDVA","21","—","Temporary custody in DV cases"],["Muslim Women (Protection of Rights on Marriage) Act, 2019","6","—","Custody of minor children after triple talaq"]],
+d:["File a custody petition in the Family Court where the child ordinarily lives.","Ask for interim custody or visitation while the case runs.","Courts may talk to the child privately, especially older children.","If a parent takes the child away illegally, a habeas corpus petition can be filed in the High Court."],
+w:"Family Court; High Court (habeas corpus)",e:["Child's school, medical records","Your income and living arrangements","Evidence of the child's bonding with you"],tl:"Apply early; status quo often influences interim custody.",h:["1098"]},
+{id:"talaq",t:"Instant triple talaq / abandoned by husband",c:"Family & marriage",k:"triple talaq teen talaq instant talaq talaq-e-biddat abandoned chhod diya muslim wife",s:"Instant triple talaq (talaq-e-biddat) by any means (spoken, written, WhatsApp) is void and a criminal offence. The wife can claim subsistence allowance and custody of minor children.",g:["family","women"],
+l:[["Muslim Women (Protection of Rights on Marriage) Act, 2019","3","—","Instant triple talaq is void and illegal"],["Same Act","4","—","Punishment up to 3 years"],["Same Act","5 / 6","—","Subsistence allowance; custody of minor children"],["Same Act","7","—","Cognizable when reported by the wife or her blood relatives; bail only after hearing the wife"],["BNSS","144","CrPC 125","Maintenance"],["PWDVA","12–22","—","Protection and residence"]],
+d:["File a police complaint; the offence is cognizable.","Apply to the Magistrate for a subsistence allowance and custody.","Abandonment can also be domestic violence (economic abuse). Consider a DV Act application."],
+w:"Police station → Magistrate",e:["Message, letter or recording of the talaq","Witnesses","Nikahnama"],tl:"As soon as possible.",h:["181","15100"]},
+{id:"property",t:"Family property / inheritance dispute",c:"Land & housing",k:"property inheritance virasat jaidad hissa share ancestral partition batwara will vasiyat sister daughter share zameen bhai",s:"Who inherits depends on religion and whether there is a will. Since 2005, Hindu daughters have the same coparcenary rights in ancestral property as sons, even if the father died earlier (Vineeta Sharma, 2020).",g:["land","family"],
+l:[["Hindu Succession Act, 1956","6","—","Daughters are coparceners by birth (2005 amendment)"],["HSA","8 / 15 / 16","—","Who inherits when a Hindu man or woman dies without a will"],["HSA","14","—","Property of a Hindu woman is her absolute property"],["Indian Succession Act, 1925","—","—","Wills, probate; succession for Christians and Parsis"],["Muslim Personal Law (Shariat) Application Act, 1937","2","—","Inheritance for Muslims (Shariat shares)"],["Specific Relief Act, 1963","34 / 38","—","Declaration of title; injunction"],["CPC","Order XX Rule 18","—","Partition suit and decree"],["Limitation Act, 1963","Art. 65 / 110","—","12 years for possession / share claims"]],
+d:["Get certified copies of land records (jamabandi, khatauni, 7/12, patta, mutation) and the title chain.","Apply for a legal heir or succession certificate if needed.","Send a legal notice demanding partition.","File a partition suit in the civil court where the property lies. Ask for an injunction so nobody sells meanwhile.","Do not sign any relinquishment deed or 'no objection' without understanding it."],
+w:"Civil court (Civil Judge) where property is located; Tehsil / revenue office for mutation",e:["Title deeds, land records","Death certificate, family tree","Will (if any)","Tax receipts"],tl:"Generally 12 years to sue for possession; 3 years to challenge many documents once you know of them.",h:["15100"]},
+{id:"encroach",t:"Land grabbed / illegal possession / encroachment",c:"Land & housing",k:"land grab kabza encroachment illegal possession zameen par kabza boundary wall plot occupied trespass bhu mafia",s:"Forcibly entering or occupying your land is criminal trespass. You also have a fast civil remedy if dispossessed within the last 6 months.",g:["land","crime"],
+l:[["BNS","329","IPC 441/447","Criminal trespass"],["BNS","324","IPC 425–427","Mischief (damaging boundary, crops)"],["BNS","336 / 340","IPC 465 / 471","Forged documents of the land"],["Specific Relief Act, 1963","6","—","Recover possession within 6 months of dispossession, without proving title"],["Specific Relief Act","5","—","Suit for possession based on title"],["CPC","Order XXXIX","—","Temporary injunction (stay)"],["BNSS","164","CrPC 145","Executive Magistrate can act where a land dispute may cause breach of peace"]],
+d:["Complain to police in writing immediately; ask them to stop the construction.","File a suit with an urgent injunction application in civil court.","If dispossessed recently, file under Specific Relief Act Section 6 within 6 months.","Check revenue records for any fraudulent mutation and object before the Tehsildar.","Many states run anti-land-grabbing cells or portals."],
+w:"Police → Civil court; Tehsildar / SDM for revenue records",e:["Title documents, land records","Photos / videos of encroachment with date","Survey or demarcation report"],tl:"Section 6 suit: 6 months. Title suit: 12 years.",h:["112"]},
+{id:"tenant",t:"Landlord–tenant dispute (rent, eviction, deposit)",c:"Land & housing",k:"landlord tenant kirayedar makaan malik rent kiraya eviction deposit security not returned ghar khali",s:"Rent and eviction are governed by your state's rent law. A landlord cannot throw you out or cut water and electricity without a court order. Many states have adopted the Model Tenancy Act, 2021.",g:["rent"],
+l:[["State Rent Control Act","—","—","Grounds of eviction, fair rent (see your state below)"],["Model Tenancy Act, 2021","—","—","Rent authority, deposit cap (2 months for residential) where adopted"],["Transfer of Property Act, 1882","105–111","—","Leases and their termination"],["BNS","329 / 351","IPC 447 / 506","Forcible entry or threats by either side"],["Registration Act, 1908","17","—","Leases over 11 months must be registered"]],
+d:["Always have a written rent agreement. Register it if it is longer than 11 months.","Pay rent through bank or UPI, or take receipts.","If the landlord refuses rent, deposit it with the Rent Controller as your state law allows.","For a deposit not returned, send a legal notice, then file a civil / small causes suit or consumer complaint.","Landlord: file an eviction petition before the Rent Controller or court. Self-help eviction is illegal."],
+w:"Rent Controller / Rent Authority / Small Causes Court (varies by state)",e:["Rent agreement","Rent receipts / bank records","Police verification form","Photos of the premises"],tl:"Varies by state law.",h:["15100"]},
+{id:"elder",t:"Elderly parents neglected / thrown out by children",c:"Elders",k:"senior citizen elderly parents maa baap old age neglect children not caring ghar se nikala maintenance budhape",s:"Children and relatives who inherit must maintain senior citizens. A tribunal can order up to ₹10,000 a month quickly, and a property gifted on the condition of care can be cancelled.",g:["family"],
+l:[["Maintenance and Welfare of Parents and Senior Citizens Act, 2007","4 / 5","—","Right to claim maintenance from children or relatives"],["MWPSC Act","9","—","Maintenance up to ₹10,000 per month"],["MWPSC Act","23","—","Gift or transfer conditioned on care can be declared void"],["MWPSC Act","24","—","Abandoning a senior citizen: up to 3 months and/or ₹5,000 fine"],["BNSS","144","CrPC 125","Maintenance of parents"],["PWDVA","—","—","Elderly women can also use the DV Act"]],
+d:["Apply to the Maintenance Tribunal (usually the SDM's office). No lawyer is needed.","The Tribunal should decide within 90 days.","If you transferred property to children who now neglect you, apply under Section 23 to cancel it.","Call Elder Line 14567 for free help, or ask police senior-citizen cells."],
+w:"Maintenance Tribunal (SDM) / Elder Line 14567",e:["Proof of relationship","Property documents / gift deed","Medical and living expenses"],tl:"No fixed limit.",h:["14567","112"]},
+{id:"pocso",t:"Child sexual abuse",c:"Children",k:"child sexual abuse pocso minor bachcha bachchi touching molest teacher relative uncle girl boy under 18",s:"Any sexual act against a person under 18 is an offence under POCSO, whatever the 'consent'. Anyone who knows of it must report it. Not reporting is itself an offence.",g:["women"],
+l:[["POCSO Act, 2012","3–6","—","Penetrative and aggravated penetrative sexual assault"],["POCSO","7–10","—","Sexual assault (touch) and aggravated sexual assault"],["POCSO","11 / 12","—","Sexual harassment of a child"],["POCSO","19 / 21","—","Duty to report; punishment for not reporting"],["POCSO","24 / 33","—","Statement at child's home by a woman officer; child-friendly special court"],["BNS","65","IPC 376(3)/376AB","Rape of a girl under 16 / under 12"],["BNS","72","IPC 228A","Never disclose the victim's identity"]],
+d:["Ensure the child is safe. Believe the child, stay calm, and don't question them repeatedly.","Call 1098 or 112, or go to the police / Special Juvenile Police Unit.","Medical exam should be done quickly; a girl child is examined by a woman doctor, with a parent present.","The Child Welfare Committee must be informed within 24 hours; the child can get support and compensation.","Do not post the child's name, photo or school on social media."],
+w:"Police / SJPU → Special POCSO Court; Child Welfare Committee",e:["Medical report","Clothes (in a paper bag, unwashed)","Messages, photos","Child's statement (recorded once, by police / magistrate)"],tl:"No time limit; report immediately.",h:["1098","112"]},
+{id:"childmarriage",t:"Child marriage being planned",c:"Children",k:"child marriage bal vivah under age shaadi minor girl 18 boy 21",s:"Marriage of a girl under 18 or a boy under 21 is a child marriage. Arranging or performing it is punishable, and a court can stop it in advance.",g:["family"],
+l:[["Prohibition of Child Marriage Act, 2006","3","—","Child marriage is voidable at the option of the child"],["PCMA","9 / 10 / 11","—","Punishment for an adult groom, those who perform it, and parents who promote it (up to 2 years)"],["PCMA","13","—","Court injunction to stop the marriage"],["POCSO / BNS 64","—","—","Sexual relations with a minor wife are rape"]],
+d:["Call 1098 or 112, or inform the Child Marriage Prohibition Officer (often the CDPO or SDM).","Police or the officer can approach the Magistrate for an injunction. A marriage done in violation of an injunction is void.","The child can later get the marriage annulled within 2 years of turning 18."],
+w:"Child Marriage Prohibition Officer / Police / Magistrate",e:["Age proof (birth certificate, school record)","Wedding card / date"],tl:"Before the wedding date.",h:["1098","112"]},
+{id:"rape",t:"Rape / sexual assault",c:"Women's safety",k:"rape sexual assault balatkar molest gang rape forced sex",s:"The law gives survivors strong rights: a Zero FIR at any station, a statement to a woman officer, free medical treatment at any hospital, and compensation. Identity must be kept secret.",g:["women"],
+l:[["BNS","63 / 64","IPC 375 / 376","Rape; punishment (min. 10 years)"],["BNS","65 / 66","IPC 376(3), 376AB / 376A","Rape of a minor; rape causing death or a vegetative state"],["BNS","70","IPC 376D","Gang rape (min. 20 years)"],["BNS","72","IPC 228A","Disclosing identity of victim"],["BNSS","173","CrPC 154","Zero FIR at any police station; recorded by a woman officer"],["BNSS","183","CrPC 164","Statement before a Magistrate"],["BNSS","184","CrPC 164A","Medical exam with consent; report to the IO within 7 days"],["BNSS","397","CrPC 357C","Free treatment at all hospitals"]],
+d:["Get to safety and call 112 / 181. Go to any police station; it must register a Zero FIR even if it happened elsewhere.","If possible, don't bathe or change clothes before the medical exam; keep clothes in a paper bag.","Any hospital (government or private) must give free treatment. The 'two-finger test' is banned.","You can ask for your statement to be recorded at home or a place of your choice, by a woman officer.","Contact a One Stop Centre (Sakhi) for shelter, counselling and a lawyer; apply for interim compensation via DLSA."],
+w:"Any police station / One Stop Centre → Sessions / Special Court",e:["Medical exam report","Clothes","Messages, call records","CCTV, location data"],tl:"No limitation; but earlier reporting preserves medical evidence (ideally within 72 hours).",h:["112","181"]},
+{id:"stalking",t:"Stalking / eve-teasing / harassment in public",c:"Women's safety",k:"stalking eve teasing chhed chhad following peecha karna comments whistle touch harassment molest gande comments",s:"Following a woman, repeatedly contacting her despite clear disinterest, lewd remarks, gestures or unwanted touching are all crimes.",g:["women"],
+l:[["BNS","78","IPC 354D","Stalking, including online"],["BNS","79","IPC 509","Words or gestures insulting a woman's modesty"],["BNS","74","IPC 354","Assault or force to outrage modesty"],["BNS","75","IPC 354A","Sexual harassment (unwelcome touch, demand for favours, showing pornography)"],["BNS","76","IPC 354B","Assault with intent to disrobe"],["BNSS","179","CrPC 160","Women cannot be forced to come to the police station as witnesses"]],
+d:["Call 112 / 181 in the moment; most cities also have women's safety apps.","Note dates, places, vehicle numbers; save messages.","File a complaint. A woman can give her statement at her home.","Tell family, friends or college / office authorities so there are witnesses."],
+w:"Police station / women's help desk",e:["Messages, call logs","CCTV locations","Witnesses"],tl:"As soon as possible.",h:["112","181","1091"]},
+{id:"falsepromise",t:"Sex on a false promise of marriage",c:"Women's safety",k:"false promise marriage shaadi ka jhansa dhokha relationship cheated sex promise",s:"The BNS now makes sexual intercourse obtained by deceit, such as a false promise of marriage with no intention to keep it, a specific offence.",g:["women"],
+l:[["BNS","69","new","Sexual intercourse by deceitful means / false promise of marriage (up to 10 years)"],["BNS","81","IPC 493","Cohabitation by deceitfully inducing a belief of lawful marriage"],["BNS","318","IPC 420","Cheating (money taken)"]],
+d:["Preserve chats, photos and proof of the promise.","File a complaint with police. Courts distinguish a false promise (made only to get consent) from a genuine relationship that failed, so evidence of intention matters."],
+w:"Police station → Sessions Court",e:["Chats where marriage was promised","Witnesses (family introduced etc.)"],tl:"As soon as possible.",h:["181"]},
+{id:"posh",t:"Sexual harassment at workplace",c:"Consumer & work",k:"workplace sexual harassment posh office boss colleague icc complaint job",s:"Every employer with 10 or more employees must have an Internal Committee (IC). For smaller workplaces, a Local Committee at the district handles complaints.",g:["women"],
+l:[["POSH Act, 2013","4","—","Internal Committee"],["POSH Act","6","—","Local Committee at the district level"],["POSH Act","9","—","Written complaint within 3 months (extendable by 3 months)"],["POSH Act","11 / 12","—","Inquiry within 90 days; interim relief such as transfer or leave"],["BNS","75","IPC 354A","Sexual harassment (criminal complaint possible too)"]],
+d:["Write down each incident: date, what happened, witnesses.","Submit a written complaint to the Internal Committee, or the Local Committee if no IC exists.","You can also complain online on the SHe-Box portal (shebox.wcd.gov.in).","You may file a police complaint in parallel."],
+w:"Internal Committee → Local Committee (District Officer) → Police",e:["Emails, chats","Witnesses","Your notes made at the time"],tl:"3 months from the last incident (extendable by 3 more).",h:["181"]},
+{id:"missing",t:"Missing person / child / kidnapping",c:"Children",k:"missing gum gaya kidnap apaharan abduction lapata child missing ransom ghar se bhaag",s:"There is no rule to wait 24 hours. For a missing child, police must register an FIR for kidnapping straight away.",g:["crime"],
+l:[["BNS","137","IPC 359–363","Kidnapping"],["BNS","140","IPC 364 / 364A","Kidnapping for murder or ransom"],["BNS","87","IPC 366","Kidnapping a woman to compel marriage"],["BNS","143","IPC 370","Human trafficking"],["Constitution","Art. 226 / 32","—","Habeas corpus petition in the High Court / Supreme Court"]],
+d:["Go to the police immediately with a recent photo and description.","For a child, insist on an FIR (Supreme Court, Bachpan Bachao Andolan 2013).","Check the Track Child / Khoya-Paya portals; inform 1098 for children.","Share the last known location, phone number and friends' contacts with police.","If police don't act, file habeas corpus in the High Court."],
+w:"Police → High Court (habeas corpus)",e:["Recent photo","Phone number, social media IDs","Last seen details"],tl:"Immediately; the first hours matter most.",h:["112","1098"]},
+{id:"caste",t:"Caste-based abuse / atrocity (SC/ST)",c:"Violence & threats",k:"caste atrocity jaati gaali sc st dalit adivasi untouchability discrimination",s:"Insulting, assaulting, boycotting or grabbing the land of a Scheduled Caste or Scheduled Tribe member because of their caste are special offences with stronger rights for victims.",g:["crime"],
+l:[["SC/ST (Prevention of Atrocities) Act, 1989","3","—","Atrocities: public caste insults, land grabbing, social boycott, etc."],["SC/ST Act","15A","—","Rights of victims and witnesses (to be heard, informed, protected)"],["SC/ST Act","18 / 18A","—","Anticipatory bail barred when a prima facie case exists; no prior enquiry needed before FIR"],["SC/ST Act","14","—","Exclusive Special Courts"],["Protection of Civil Rights Act, 1955","—","—","Untouchability offences"]],
+d:["File an FIR; the investigation is done by an officer not below DSP rank.","Victims are entitled to relief money under the SC/ST Rules, in stages.","Contact the District Social Welfare Officer or the National / State Commission for SCs / STs if police don't act."],
+w:"Police → Special Court; National Commission for Scheduled Castes / Tribes",e:["Witnesses to the public insult","Videos / audio","Caste certificate"],tl:"As soon as possible.",h:["112","14566"]},
+{id:"firrefused",t:"Police refusing to register FIR",c:"Police, arrest & courts",k:"police not registering fir refused complaint not taken thana fir nahi likh rahe sp magistrate 156(3)",s:"Police must register an FIR when information reveals a cognizable offence (Lalita Kumari, 2013). If they refuse, you have clear remedies.",g:[],
+l:[["BNSS","173(1)","CrPC 154(1)","FIR must be registered; Zero FIR at any station; e-FIR allowed"],["BNSS","173(2)","CrPC 154(2)","Free copy of the FIR to the informant"],["BNSS","173(3)","—","Preliminary enquiry allowed (14 days) only for offences punishable 3–7 years"],["BNSS","173(4)","CrPC 154(3)","Send the complaint to the Superintendent of Police"],["BNSS","175(3)","CrPC 156(3)","Magistrate can order police to register and investigate"],["BNS","199","IPC 166A","Public servant failing to record information (some offences against women)"]],
+d:["Give a written complaint and ask for a receipt (General Diary entry number).","If refused, send the complaint to the SP / Commissioner by post or email.","If still no action, file an application before the Judicial Magistrate under BNSS 175(3), with an affidavit and proof you approached the SP.","For non-cognizable offences, police record an NCR and you approach the Magistrate."],
+w:"SP / Commissioner → Judicial Magistrate",e:["Copy of your complaint with receipt","Proof of sending to SP (postal receipt / email)"],tl:"Act quickly so evidence isn't lost.",h:["112"]},
+{id:"arrest",t:"Someone I know has been arrested / bail",c:"Police, arrest & courts",k:"arrest giraftar bail zamanat anticipatory bail police custody detained lockup jail rights",s:"An arrested person has constitutional and statutory rights: to know the grounds, to inform family, to meet a lawyer, and to be produced before a Magistrate within 24 hours.",g:[],
+l:[["Constitution","Art. 22","—","Right to be told the grounds, to consult a lawyer, and to be produced within 24 hours"],["BNSS","35","CrPC 41 / 41A","When police may arrest without warrant; notice of appearance in place of arrest"],["BNSS","47 / 48","CrPC 50 / 50A","Grounds of arrest; right to inform a relative"],["BNSS","38","CrPC 41D","Right to meet an advocate during interrogation"],["BNSS","58","CrPC 57","No detention beyond 24 hours without a Magistrate"],["BNSS","478 / 480","CrPC 436 / 437","Bail in bailable and non-bailable offences"],["BNSS","482","CrPC 438","Anticipatory bail"],["BNSS","483","CrPC 439","Bail by the Sessions Court / High Court"],["BNSS","479","CrPC 436A","Undertrial release after serving half (one-third for first offenders) of the maximum sentence"]],
+d:["Ask which police station and the sections charged; the arrest memo must be signed by a witness.","In a bailable offence, bail is a right; pay the bond at the station or court.","For non-bailable offences, apply for bail before the Magistrate, then the Sessions Court or High Court.","If arrest is feared, apply for anticipatory bail before the Sessions Court or High Court.","Contact the legal aid lawyer at the court or call 15100. A person in custody is entitled to free legal aid."],
+w:"Police station → Magistrate → Sessions Court → High Court",e:["Arrest memo","FIR copy","ID and address proof of surety"],tl:"Production within 24 hours; default bail if the chargesheet isn't filed in 60 / 90 days (BNSS 187).",h:["15100"]},
+{id:"defamation",t:"Defamation / false allegations / insult",c:"Police, arrest & courts",k:"defamation badnami maanhani insult false allegation false case jhutha case reputation",s:"Making or publishing false statements that harm someone's reputation is defamation, both a crime and a civil wrong. For a false criminal case against you, remedies include quashing and prosecution for false evidence.",g:[],
+l:[["BNS","356","IPC 499 / 500","Defamation (community service is now a possible punishment)"],["BNS","227–229","IPC 191–193","Giving or fabricating false evidence"],["BNS","248","IPC 211","False charge of an offence made with intent to injure"],["BNSS","528","CrPC 482","High Court's power to quash a false FIR"],["BNSS","222","CrPC 199","Defamation is prosecuted only on the complaint of the person defamed"]],
+d:["Preserve the statement (screenshots, newspaper, recording) with date.","Send a legal notice demanding an apology or retraction.","File a criminal complaint before the Magistrate and / or a civil suit for damages.","For a false FIR against you, apply for anticipatory bail and consider a quashing petition in the High Court."],
+w:"Judicial Magistrate; Civil court; High Court (quashing)",e:["Copies / screenshots","Witnesses who saw or heard it","Proof of harm"],tl:"Criminal complaint: generally within 3 years. Civil suit: 1 year.",h:["15100"]},
+{id:"consumer",t:"Defective product / bad service / refund refused",c:"Consumer & work",k:"consumer complaint defective product refund service deficiency online shopping builder flat possession delay insurance claim rejected bank charges",s:"Consumer Commissions give a cheap and fairly quick remedy. You can file online without a lawyer.",g:[],
+l:[["Consumer Protection Act, 2019","35","—","Complaint before the District Commission"],["CPA 2019","34 / 47 / 58","—","District up to ₹50 lakh; State ₹50 lakh–₹2 crore; National above ₹2 crore (2021 rules)"],["CPA 2019","69","—","File within 2 years of the cause of action"],["CPA 2019","2(47)","—","Unfair trade practices, misleading ads"],["RERA, 2016","31","—","Complaints against builders for delayed flats"]],
+d:["Send a written complaint to the seller or company, and keep the reply.","Call the National Consumer Helpline 1915 or file on consumerhelpline.gov.in for pre-litigation settlement.","File on e-Daakhil (edaakhil.nic.in). Fees are nil up to ₹5 lakh.","For builders, the state RERA authority is often faster."],
+w:"NCH 1915 → District Consumer Commission (e-Daakhil); State RERA for builders",e:["Bill / invoice","Warranty card","Emails and chats with the company","Photos of the defect"],tl:"2 years.",h:["1915"]},
+{id:"accident",t:"Road accident / hit-and-run",c:"Accidents & health",k:"accident road accident hit and run takkar truck car bike injury death compensation insurance mact claim",s:"Victims or families can claim compensation from the insurer through the Motor Accident Claims Tribunal (MACT), and the driver can face criminal charges.",g:[],
+l:[["BNS","106(1)","IPC 304A","Death by rash or negligent act"],["BNS","106(2)","new","Hit-and-run (fleeing without reporting): up to 10 years. Kept on hold by the government at the time of writing."],["BNS","281","IPC 279","Rash driving"],["BNS","125","IPC 336–338","Endangering life or safety"],["Motor Vehicles Act, 1988","166","—","Compensation claim before MACT"],["MV Act","161","—","Hit-and-run compensation: ₹2 lakh (death), ₹50,000 (grievous injury)"],["MV Act","164","—","No-fault compensation: ₹5 lakh (death), ₹2.5 lakh (grievous)"],["MV Act","134A","—","Good Samaritans who help are protected from harassment"]],
+d:["Get the injured to hospital; anyone who helps is protected as a Good Samaritan.","Make sure an FIR is registered; note the vehicle number.","Police must send a Detailed Accident Report to the MACT; you can also file a claim yourself.","For hit-and-run (unknown vehicle), apply to the Claims Enquiry Officer (usually the SDM / Tehsildar)."],
+w:"Police → Motor Accident Claims Tribunal",e:["FIR, post-mortem / medical records","Vehicle number, photos","Income proof of the victim","Hospital bills"],tl:"MACT claim within 6 months of the accident (Section 166(3), 2019 amendment).",h:["112","108"]},
+{id:"medneg",t:"Medical negligence",c:"Accidents & health",k:"medical negligence doctor hospital wrong treatment operation death negligence galat ilaaj",s:"A patient harmed by clearly careless treatment can seek compensation in a Consumer Commission, complain to the medical council, and in serious cases file a criminal complaint.",g:[],
+l:[["Consumer Protection Act, 2019","35","—","Compensation for deficiency in medical service"],["BNS","106(1)","IPC 304A","Death by negligence (up to 2 years for registered doctors)"],["NMC Act, 2019","—","—","Complaint to the State Medical Council / NMC for misconduct"],["Clinical Establishments Act, 2010","—","—","Standards for hospitals (in adopting states)"]],
+d:["Request a full copy of medical records. Hospitals should give them within 72 hours.","Get an independent medical opinion.","File a consumer complaint for compensation.","For a criminal case, courts generally want an expert medical opinion first (Jacob Mathew, 2005)."],
+w:"Consumer Commission; State Medical Council; Police / Magistrate",e:["Complete medical records, bills","Independent expert opinion"],tl:"Consumer complaint: 2 years.",h:["1915"]},
+{id:"bigamy",t:"Husband / wife married again (bigamy)",c:"Family & marriage",k:"second marriage doosri shaadi bigamy affair extra marital husband married again",s:"For Hindus, Christians, Parsis and court marriages, marrying again while the first spouse is alive is void and a crime.",g:["family"],
+l:[["BNS","82","IPC 494 / 495","Bigamy (up to 7 years; 10 years if the earlier marriage was concealed)"],["HMA","5 / 11 / 17","—","Second marriage is void; Section 17 applies the penal law"],["HMA","13(1)(i)","—","Voluntary intercourse outside marriage is a ground for divorce"],["BNSS","219","CrPC 198","Court takes cognizance only on the complaint of the aggrieved spouse"]],
+d:["Collect proof of the second marriage (photos, invitation, witnesses, registration).","File a complaint before the Magistrate.","You may also seek divorce, maintenance and DV Act relief."],
+w:"Judicial Magistrate; Family Court",e:["Proof of both marriages","Witnesses"],tl:"Generally within 3 years of knowing.",h:["181"]},
+{id:"livein",t:"Live-in relationship rights",c:"Family & marriage",k:"live in relationship partner bina shaadi saath rehna rights maintenance",s:"Live-in relationships are not illegal. A woman in a relationship 'in the nature of marriage' can seek protection and maintenance under the DV Act, and children born of it have inheritance rights in their parents' property.",g:["family"],
+l:[["PWDVA","2(f)","—","'Domestic relationship' includes a relationship in the nature of marriage (D. Velusamy, 2010)"],["PWDVA","20","—","Monetary relief"],["Uttarakhand UCC, 2024","—","—","Live-in relationships must be registered in Uttarakhand"]],
+d:["Keep proof of living together (address documents, joint accounts, photos).","For abuse, use the DV Act route. For threats from family, the High Court can order police protection."],
+w:"Magistrate (DV Act); High Court (protection)",e:["Joint residence proof","Photos, messages"],tl:"—",h:["181"]},
+{id:"loanapp",t:"Loan recovery harassment / illegal loan app",c:"Cyber",k:"loan app recovery agent harassment calls abuse contacts photos morph emi bank recovery",s:"Recovery agents cannot threaten, abuse, call at odd hours or contact your family to shame you. Many instant loan apps are illegal.",g:[],
+l:[["RBI Fair Practices Code / Digital Lending Directions","—","—","Rules on recovery conduct; calls only between 8 am and 7 pm"],["BNS","351 / 352","IPC 506 / 504","Threats and insults"],["BNS","308","IPC 384","Extortion"],["IT Act","66E / 67","—","Misuse of your photos"]],
+d:["Check whether the lender is RBI-registered (sachet.rbi.org.in).","Report harassment at cybercrime.gov.in / 1930 and to police.","Complain to the bank or NBFC, then the RBI Ombudsman (cms.rbi.org.in).","Report illegal apps on the Sachet portal and to the app store."],
+w:"Police / cybercrime.gov.in; RBI Ombudsman",e:["Call recordings, messages","Loan agreement, app name"],tl:"As soon as possible.",h:["1930"]}
+];
+
+/* state laws: tag + text */
+const S={
+"All India":[],
+"Andhra Pradesh":[["rent","AP Buildings (Lease, Rent and Eviction) Control Act, 1960"],["crime","AP Prevention of Dangerous Activities Act, 1986 (preventive detention)"],["land","AP Land Grabbing (Prohibition) Act, 1982"]],
+"Assam":[["women","Assam Witch Hunting (Prohibition, Prevention and Protection) Act, 2015"],["land","Assam Land and Revenue Regulation, 1886"]],
+"Bihar":[["liquor","Bihar Prohibition and Excise Act, 2016 (total liquor ban)"],["land","Bihar Land Disputes Resolution Act, 2009"],["rent","Bihar Buildings (Lease, Rent and Eviction) Control Act, 1982"]],
+"Delhi":[["rent","Delhi Rent Control Act, 1958"],["crime","Delhi Police Act, 1978"],["women","Delhi Commission for Women: helpline 181"]],
+"Goa":[["family","Goa Civil Code (Portuguese Civil Code, 1867): uniform marriage, community of property between spouses"],["rent","Goa Buildings (Lease, Rent and Eviction) Control Act, 1968"]],
+"Gujarat":[["liquor","Gujarat Prohibition Act, 1949 (liquor ban)"],["crime","Gujarat Control of Terrorism and Organised Crime Act, 2015"],["land","Gujarat Land Grabbing (Prohibition) Act, 2020"],["land","Gujarat Disturbed Areas Act, 1991 (property transfer restrictions)"]],
+"Haryana":[["rent","Haryana Urban (Control of Rent and Eviction) Act, 1973"],["religion","Haryana Prevention of Unlawful Conversion of Religion Act, 2022"],["land","Punjab Land Revenue Act, 1887 (as applicable in Haryana)"]],
+"Himachal Pradesh":[["rent","HP Urban Rent Control Act, 1987"],["religion","HP Freedom of Religion Act, 2019"],["land","HP Tenancy and Land Reforms Act, 1972 (s.118: limits on land purchase by non-agriculturists)"]],
+"Jammu & Kashmir":[["crime","J&K Public Safety Act, 1978 (preventive detention)"],["land","J&K Land Revenue Act, 1996 (Samvat)"],["rent","J&K Houses and Shops Rent Control Act, 1966"],["family","Since 2019 central laws such as BNS, BNSS, PWDVA, POCSO, HMA and the MWPSC Act apply fully"]],
+"Jharkhand":[["women","Jharkhand Prevention of Witch (Daain) Practices Act, 2001"],["land","Chotanagpur Tenancy Act, 1908 and Santhal Pargana Tenancy Act, 1949 (restrictions on tribal land transfer)"]],
+"Karnataka":[["crime","Karnataka Control of Organised Crimes Act, 2000"],["rent","Karnataka Rent Act, 1999"],["crime","Karnataka Prevention and Eradication of Inhuman Evil Practices and Black Magic Act, 2017"],["land","Karnataka Land Revenue Act, 1964"]],
+"Kerala":[["crime","Kerala Anti-Social Activities (Prevention) Act, 2007 (KAAPA)"],["rent","Kerala Buildings (Lease and Rent Control) Act, 1965"],["crime","Kerala Police Act, 2011"]],
+"Madhya Pradesh":[["religion","MP Freedom of Religion Act, 2021"],["land","MP Land Revenue Code, 1959"],["rent","MP Accommodation Control Act, 1961"]],
+"Maharashtra":[["crime","Maharashtra Control of Organised Crime Act, 1999 (MCOCA)"],["rent","Maharashtra Rent Control Act, 1999"],["crime","Maharashtra Anti-Black Magic Act, 2013"],["land","Maharashtra Land Revenue Code, 1966 (7/12 extract)"]],
+"Punjab":[["rent","East Punjab Urban Rent Restriction Act, 1949"],["land","Punjab Land Revenue Act, 1887 (jamabandi, mutation)"],["crime","Punjab Police Act, 2007"]],
+"Rajasthan":[["rent","Rajasthan Rent Control Act, 2001"],["land","Rajasthan Land Revenue Act, 1956 and Rajasthan Tenancy Act, 1955"]],
+"Tamil Nadu":[["crime","TN Goondas Act, 1982 (preventive detention)"],["rent","TN Regulation of Rights and Responsibilities of Landlords and Tenants Act, 2017"],["women","TN Prohibition of Harassment of Women Act, 1998"]],
+"Telangana":[["crime","Telangana Prevention of Dangerous Activities Act, 1986 (PD Act)"],["rent","Telangana Buildings (Lease, Rent and Eviction) Control Act, 1960"],["land","Telangana Rights in Land and Pattadar Pass Books Act, 2020 (Dharani / Bhu Bharati records)"]],
+"Uttar Pradesh":[["crime","UP Gangsters and Anti-Social Activities (Prevention) Act, 1986"],["religion","UP Prohibition of Unlawful Conversion of Religion Act, 2021"],["rent","UP Regulation of Urban Premises Tenancy Act, 2021"],["land","UP Revenue Code, 2006"]],
+"Uttarakhand":[["family","Uniform Civil Code of Uttarakhand, 2024: common rules for marriage, divorce and succession; compulsory marriage and live-in registration"],["religion","Uttarakhand Freedom of Religion Act, 2018"]],
+"West Bengal":[["rent","West Bengal Premises Tenancy Act, 1997"],["land","West Bengal Land Reforms Act, 1955"]]
+};
+const TAGN={rent:"Rent & tenancy",land:"Land & revenue",crime:"Police & special crime laws",family:"Family law",women:"Women's protection",religion:"Religious conversion",liquor:"Liquor prohibition"};
+
+const C=[["IPC 34","BNS 3(5)","Common intention"],["IPC 120B","BNS 61","Criminal conspiracy"],["IPC 124A","BNS 152","Sedition → acts endangering sovereignty"],["IPC 153A","BNS 196","Promoting enmity between groups"],["IPC 166A","BNS 199","Public servant failing to record information"],["IPC 191–193","BNS 227–229","False evidence"],["IPC 228A","BNS 72","Disclosing identity of rape victim"],["IPC 279","BNS 281","Rash driving"],["IPC 294","BNS 296","Obscene acts in public"],["IPC 295A","BNS 299","Outraging religious feelings"],["IPC 302","BNS 103","Murder"],["IPC 304","BNS 105","Culpable homicide not amounting to murder"],["IPC 304A","BNS 106","Death by negligence"],["IPC 304B","BNS 80","Dowry death"],["IPC 306","BNS 108","Abetment of suicide"],["IPC 307","BNS 109","Attempt to murder"],["IPC 309","BNS 226 (changed)","Attempt to suicide → attempt to suicide to compel a public servant"],["IPC 323","BNS 115(2)","Voluntarily causing hurt"],["IPC 324","BNS 118(1)","Hurt by dangerous weapon"],["IPC 325","BNS 117(2)","Grievous hurt"],["IPC 326","BNS 118(2)","Grievous hurt by dangerous weapon"],["IPC 326A/B","BNS 124","Acid attack"],["IPC 341","BNS 126(2)","Wrongful restraint"],["IPC 342","BNS 127(2)","Wrongful confinement"],["IPC 354","BNS 74","Outraging modesty of a woman"],["IPC 354A","BNS 75","Sexual harassment"],["IPC 354B","BNS 76","Assault to disrobe"],["IPC 354C","BNS 77","Voyeurism"],["IPC 354D","BNS 78","Stalking"],["IPC 363","BNS 137(2)","Kidnapping"],["IPC 364A","BNS 140(2)","Kidnapping for ransom"],["IPC 366","BNS 87","Kidnapping woman to compel marriage"],["IPC 370","BNS 143","Trafficking"],["IPC 375/376","BNS 63/64","Rape"],["IPC 376D","BNS 70","Gang rape"],["IPC 377","Not retained","Unnatural offences (consensual adult acts decriminalised in 2018)"],["IPC 379","BNS 303(2)","Theft"],["IPC 380","BNS 305","Theft in dwelling house"],["IPC 384","BNS 308","Extortion"],["IPC 392","BNS 309","Robbery"],["IPC 395","BNS 310","Dacoity"],["IPC 406","BNS 316","Criminal breach of trust"],["IPC 411","BNS 317","Receiving stolen property"],["IPC 419","BNS 319","Cheating by personation"],["IPC 420","BNS 318(4)","Cheating"],["IPC 427","BNS 324","Mischief"],["IPC 447","BNS 329","Criminal trespass"],["IPC 452","BNS 333","House-trespass after preparing for hurt"],["IPC 465","BNS 336","Forgery"],["IPC 467","BNS 338","Forgery of valuable security / will"],["IPC 471","BNS 340","Using forged document"],["IPC 494","BNS 82","Bigamy"],["IPC 497","Not retained","Adultery (struck down in 2018)"],["IPC 498A","BNS 85/86","Cruelty by husband / relatives"],["IPC 499/500","BNS 356","Defamation"],["IPC 504","BNS 352","Intentional insult"],["IPC 506","BNS 351","Criminal intimidation"],["IPC 509","BNS 79","Insulting modesty of a woman"],["—","BNS 69","New: sex by deceit / false promise of marriage"],["—","BNS 103(2)","New: mob lynching"],["—","BNS 111/112","New: organised crime / petty organised crime"],["—","BNS 304","New: snatching"],["CrPC 41","BNSS 35","Arrest without warrant"],["CrPC 41A","BNSS 35(3)","Notice of appearance"],["CrPC 50","BNSS 47","Grounds of arrest"],["CrPC 57","BNSS 58","24-hour production"],["CrPC 107","BNSS 126","Security for keeping peace"],["CrPC 125","BNSS 144","Maintenance"],["CrPC 144","BNSS 163","Prohibitory orders"],["CrPC 145","BNSS 164","Land dispute / breach of peace"],["CrPC 154","BNSS 173","FIR"],["CrPC 155","BNSS 174","Non-cognizable information (NCR)"],["CrPC 156(3)","BNSS 175(3)","Magistrate orders investigation"],["CrPC 160","BNSS 179","Summoning witnesses (women, children, elderly exempt from station)"],["CrPC 161","BNSS 180","Police examination of witnesses"],["CrPC 164","BNSS 183","Statement before Magistrate"],["CrPC 167","BNSS 187","Remand; default bail"],["CrPC 173","BNSS 193","Chargesheet / police report"],["CrPC 174","BNSS 194","Inquest"],["CrPC 200","BNSS 223","Private complaint to Magistrate"],["CrPC 357A","BNSS 396","Victim compensation"],["CrPC 436","BNSS 478","Bail in bailable offences"],["CrPC 437","BNSS 480","Bail in non-bailable offences"],["CrPC 438","BNSS 482","Anticipatory bail"],["CrPC 439","BNSS 483","Bail by High Court / Sessions"],["CrPC 482","BNSS 528","High Court inherent powers (quashing)"],["Evidence Act 24–26","BSA 22–23","Confessions"],["Evidence Act 27","BSA 23 proviso","Discovery from accused's statement"],["Evidence Act 65B","BSA 63","Electronic evidence certificate"],["Evidence Act 113A","BSA 117","Presumption: abetment of suicide of married woman"],["Evidence Act 113B","BSA 118","Presumption: dowry death"]];
+
+const G=[["FIR","First Information Report: the first written record of a cognizable crime at the police station. You get a free copy."],["Zero FIR","An FIR any police station must register, even if the crime happened elsewhere. It is then transferred."],["e-FIR","An FIR filed online. You must sign it at the station within 3 days."],["Cognizable offence","A serious crime where police can arrest without a warrant and must register an FIR (theft, assault with weapon, rape, cheating)."],["Non-cognizable offence","A minor offence (e.g. simple hurt, defamation). Police record an NCR and need the Magistrate's permission to investigate."],["Bailable / non-bailable","For bailable offences, bail is a right. For non-bailable offences, the court decides."],["Anticipatory bail","Bail granted before arrest, when you fear arrest in a non-bailable case (BNSS 482)."],["Chargesheet","The police report filed in court after investigation, naming the accused and evidence (BNSS 193)."],["Quashing","The High Court cancelling a false or frivolous FIR or case (BNSS 528)."],["Free legal aid","Under Legal Services Authorities Act s.12, free lawyers for women, children, SC/ST, persons in custody, disabled persons and those under the income limit. Call 15100 or visit the DLSA at the district court."],["Lok Adalat","A free settlement forum for compoundable, civil, family and bank cases. Its award is final and court fees are refunded."],["Stridhan","All gifts given to a woman before, at, or after marriage. It is her absolute property."],["Legal notice","A formal letter through a lawyer stating your claim. It is often required before suing (e.g. cheque bounce)."],["Limitation","The deadline to file a case. Miss it and the court may refuse to hear you."],["Habeas corpus","A High Court petition to produce a person who is illegally detained or missing."],["Compoundable offence","An offence that the victim can settle with the accused, with or without court permission."]];
+
+const H=[["112","Emergency Response Support System: police, fire, ambulance (all India)"],["100","Police"],["181","Women Helpline (24×7)"],["1091","Women's police helpline (many states)"],["1098","Child Helpline"],["1930","Cyber financial fraud; also cybercrime.gov.in"],["14567","Elder Line for senior citizens"],["15100","NALSA free legal aid"],["1915","National Consumer Helpline"],["14566","National helpline against atrocities on SC/ST"],["14416","Tele-MANAS mental health support"],["108 / 102","Ambulance"]];
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let cat="All",cur=null,state="All India";
+try{state=localStorage.getItem("ns-state")||"All India"}catch(e){}
+if(!S[state])state="All India";
+
+$("#st").innerHTML=Object.keys(S).map(s=>`<option ${s===state?"selected":""}>${s}</option>`).join("");
+$("#chips").innerHTML=CATS.map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join("");
+$("#try").innerHTML="Try: "+["pati maar peet","cheque bounce","UPI fraud","zameen par kabza","dahej","bail"].map(t=>`<button data-t="${t}">${t}</button>`).join("");
+
+function score(x,q){
+  if(!q)return 1;
+  const toks=q.toLowerCase().split(/[^a-z0-9ऀ-ॿ]+/).filter(t=>t.length>1);
+  if(!toks.length)return 1;
+  const T=x.t.toLowerCase(),K=x.k,L=(x.s+" "+x.l.map(l=>l.join(" ")).join(" ")).toLowerCase();
+  let s=0;
+  for(const t of toks){if(T.includes(t))s+=3;if(K.includes(t))s+=2;if(L.includes(t))s+=1}
+  return s;
+}
+function render(){
+  const q=$("#q").value.trim();
+  const r=I.map(x=>[x,score(x,q)]).filter(([x,s])=>s>0&&(cat==="All"||x.c===cat)).sort((a,b)=>b[1]-a[1]).map(a=>a[0]);
+  $("#cnt").textContent=r.length?`${r.length} matching situation${r.length>1?"s":""}`:"No match. Try simpler words, or pick a category.";
+  $("#list").innerHTML=r.map(x=>`<button class="it" role="listitem" data-id="${x.id}" aria-current="${cur&&cur.id===x.id}">${esc(x.t)}<small>${esc(x.c)}</small></button>`).join("");
+  if(r.length&&(!cur||!r.includes(cur)))show(r[0],false);
+  if(!r.length){$("#det").innerHTML=""}
+}
+function stateBlock(x){
+  if(state==="All India")return `<div class="warn">Select your state in the search bar to see state laws that also apply.</div>`;
+  const tags=x.g||[];
+  const rows=S[state].filter(r=>tags.includes(r[0]));
+  if(!rows.length)return `<div class="warn">No special ${esc(state)} law changes the central law for this situation. The central sections above apply.</div>`;
+  return `<div class="box stl"><h3>Also applies in ${esc(state)}</h3><ul>${rows.map(r=>`<li><b>${TAGN[r[0]]}:</b> ${esc(r[1])}</li>`).join("")}</ul></div>`;
+}
+function show(x,scroll){
+  cur=x;
+  for(const b of document.querySelectorAll(".it"))b.setAttribute("aria-current",b.dataset.id===x.id);
+  $("#det").innerHTML=`<div class="cat">${esc(x.c)}</div><h2>${esc(x.t)}</h2><p class="sum">${esc(x.s)}</p>
+  <div class="box"><h3>Laws and sections that apply</h3><div class="scroll"><table class="stack"><thead><tr><th>Law</th><th>Section</th><th>Old section</th><th>What it covers</th></tr></thead><tbody>${x.l.map(l=>`<tr><td>${esc(l[0])}</td><td class="new">${esc(l[1])}</td><td class="old">${esc(l[2])}</td><td>${esc(l[3])}</td></tr>`).join("")}</tbody></table></div></div>
+  ${stateBlock(x)}
+  <div class="grid2" style="margin-top:18px">
+    <div class="box"><h3>What to do now</h3><ol>${x.d.map(d=>`<li>${esc(d)}</li>`).join("")}</ol></div>
+    <div style="display:grid;gap:18px">
+      <div class="box"><h3>Where to go</h3><p style="margin:0">${esc(x.w)}</p></div>
+      <div class="box"><h3>Evidence to keep</h3><ul>${x.e.map(e=>`<li>${esc(e)}</li>`).join("")}</ul></div>
+      <div class="box"><h3>Time limit</h3><p style="margin:0">${esc(x.tl)}</p></div>
+    </div>
+  </div>
+  <div class="box" style="margin-top:18px"><h3>Call</h3><div class="hl">${x.h.map(n=>{const f=H.find(h=>h[0]===n);return `<span><b>${esc(n)}</b> ${f?esc(f[1].split(":")[0].split(";")[0]):""}</span>`}).join("")}</div></div>
+  <div class="acts"><button class="btn" id="cp">Copy this guide</button><button class="btn alt" id="sh">Copy link</button><span id="msg" style="align-self:center;font-size:14px;color:var(--mut)"></span></div>
+  <div class="warn">General information, not legal advice. Every case turns on its facts. Talk to an advocate or the District Legal Services Authority (15100) before filing.</div>`;
+  if(location.hash!=="#"+x.id)history.replaceState(null,"","#"+x.id);
+  if(scroll&&matchMedia("(max-width:860px)").matches)$("#det").scrollIntoView({behavior:"smooth"});
+}
+function copyText(t){const m=$("#msg");navigator.clipboard.writeText(t).then(()=>m.textContent="Copied",()=>m.textContent="Copy not allowed here")}
+$("#det").addEventListener("click",e=>{
+  if(!cur)return;
+  if(e.target.id==="cp")copyText(`${cur.t}\n\n${cur.s}\n\nLAWS:\n${cur.l.map(l=>`- ${l[0]} ${l[1]}${l[2]!=="—"?` (old ${l[2]})`:""}: ${l[3]}`).join("\n")}\n\nWHAT TO DO:\n${cur.d.map((d,i)=>`${i+1}. ${d}`).join("\n")}\n\nWHERE: ${cur.w}\nTIME LIMIT: ${cur.tl}\nHELPLINES: ${cur.h.join(", ")}\n\n(General information, not legal advice. Nyay Sahayak)`);
+  if(e.target.id==="sh")copyText(location.href.split("#")[0]+"#"+cur.id);
+});
+$("#list").addEventListener("click",e=>{const b=e.target.closest(".it");if(b)show(I.find(x=>x.id===b.dataset.id),true)});
+$("#chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cat=b.dataset.c;for(const c of document.querySelectorAll(".chip"))c.setAttribute("aria-pressed",c===b);cur=null;render()});
+$("#try").addEventListener("click",e=>{const t=e.target.dataset.t;if(t){$("#q").value=t;cur=null;render()}});
+$("#q").addEventListener("input",()=>{cur=null;render()});
+$("#st").addEventListener("change",e=>{state=e.target.value;try{localStorage.setItem("ns-state",state)}catch(_){};renderState();if(cur)show(cur,false)});
+
+function renderState(){
+  $("#stH").textContent=state==="All India"?"Laws specific to your state":`Laws specific to ${state}`;
+  const rows=S[state];
+  $("#stCards").innerHTML=!rows.length?`<div class="box"><h3>Choose a state</h3><p>Use the state menu at the top to see that state's rent, land, police and special laws.</p></div>`:rows.map(r=>`<div class="box"><h3>${TAGN[r[0]]}</h3><p>${esc(r[1])}</p></div>`).join("")+`<div class="box"><h3>Check the latest</h3><p>State laws are amended often. Verify on indiacode.nic.in or the state law department site.</p></div>`;
+}
+function renderConv(){
+  const q=$("#cq").value.trim().toLowerCase();
+  const r=C.filter(c=>!q||c.join(" ").toLowerCase().includes(q));
+  $("#ctab tbody").innerHTML=r.map(c=>`<tr><td class="old">${esc(c[0])}</td><td class="new">${esc(c[1])}</td><td>${esc(c[2])}</td></tr>`).join("")||`<tr><td colspan="3">No match</td></tr>`;
+}
+$("#cq").addEventListener("input",renderConv);
+$("#gl").innerHTML=G.map(g=>`<div class="box"><h3>${esc(g[0])}</h3><p>${esc(g[1])}</p></div>`).join("");
+$("#hp").innerHTML=H.map(h=>`<div class="box"><h3 style="color:var(--mar2);font-size:24px">${esc(h[0])}</h3><p>${esc(h[1])}</p></div>`).join("")+`<div class="box"><h3>Portals</h3><p>cybercrime.gov.in · edaakhil.nic.in · shebox.wcd.gov.in · nalsa.gov.in · sancharsaathi.gov.in · cms.rbi.org.in · indiacode.nic.in · ecourts.gov.in</p></div>`;
+
+const h0=location.hash.slice(1);const fromHash=I.find(x=>x.id===h0);
+render();if(fromHash)show(fromHash,false);
+window.addEventListener("hashchange",()=>{const x=I.find(i=>i.id===location.hash.slice(1));if(x&&x!==cur)show(x,true)});
+renderState();renderConv();
+}
+</script>
+</body>
+</html>
